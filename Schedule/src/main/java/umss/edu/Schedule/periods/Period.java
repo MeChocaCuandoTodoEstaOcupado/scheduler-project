@@ -1,6 +1,7 @@
 package umss.edu.Schedule.periods;
 
 import lombok.Data;
+import umss.edu.Schedule.groups.Group;
 
 import javax.persistence.*;
 import javax.validation.constraints.NotBlank;
@@ -17,14 +18,17 @@ public class Period implements Serializable {
     @GeneratedValue(strategy = GenerationType.SEQUENCE)
     private Long id;
 
-    @NotBlank
     @Enumerated(EnumType.STRING)
     @Column(nullable = false)
     private DayOfWeek day;
 
     @Temporal(TemporalType.TIME)
-    Date startTime;
+    private Date startTime;
 
     @Temporal(TemporalType.TIME)
-    Date endTime;
+    private Date endTime;
+
+    @ManyToOne()
+    @JoinColumn(name = "group_id", referencedColumnName = "id")
+    private Group group;
 }

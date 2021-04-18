@@ -1,10 +1,14 @@
 package umss.edu.Schedule.teachers;
 
 import lombok.Data;
+import org.springframework.data.rest.core.annotation.RestResource;
+import umss.edu.Schedule.subject.Subject;
 
 import javax.persistence.*;
 import javax.validation.constraints.NotBlank;
 import java.io.Serializable;
+import java.util.HashSet;
+import java.util.Set;
 
 @Entity
 @Table(name = "TEACHER")
@@ -18,4 +22,8 @@ public class Teacher implements Serializable {
     @NotBlank
     @Column(nullable = false, unique = true)
     private String name;
+
+    @RestResource(exported = false)
+    @OneToMany(mappedBy = "teacher")
+    private Set<Subject> subjects = new HashSet<>();
 }
