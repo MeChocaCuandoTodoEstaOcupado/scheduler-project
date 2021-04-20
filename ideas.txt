@@ -1,0 +1,10 @@
+to work
+fix nested errors in crud
+create endpoint to get genetics recomendations
+body: {
+subjectIds:[],
+preferences:{
+jerarky,
+teachersPreference:[]
+}
+}
