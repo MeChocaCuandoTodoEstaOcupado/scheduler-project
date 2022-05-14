@@ -5,6 +5,7 @@ import lombok.Data;
 import org.springframework.data.rest.core.annotation.RestResource;
 import umss.edu.Schedule.periods.Period;
 import umss.edu.Schedule.subject.Subject;
+import umss.edu.Schedule.teachers.Teacher;
 
 import javax.persistence.*;
 import java.io.Serializable;
@@ -31,4 +32,9 @@ public class Group implements Serializable {
     @RestResource(exported = false)
     @OneToMany(mappedBy = "group")
     private Set<Period> periods = new HashSet<>();
+
+    @RestResource(exported = false)
+    @ManyToOne()
+    @JoinColumn(name = "teacher_id", referencedColumnName = "id")
+    private Teacher teacher;
 }

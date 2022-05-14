@@ -27,8 +27,4 @@ public class Subject implements Serializable {
     @OneToMany(mappedBy = "subject")
     private Set<Group> groups = new HashSet<>();
 
-    @RestResource(exported = false)
-    @ManyToOne()
-    @JoinColumn(name = "teacher_id", referencedColumnName = "id")
-    private Teacher teacher;
 }

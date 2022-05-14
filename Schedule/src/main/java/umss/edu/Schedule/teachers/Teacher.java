@@ -2,6 +2,7 @@ package umss.edu.Schedule.teachers;
 
 import lombok.Data;
 import org.springframework.data.rest.core.annotation.RestResource;
+import umss.edu.Schedule.groups.Group;
 import umss.edu.Schedule.subject.Subject;
 
 import javax.persistence.*;
@@ -19,11 +20,10 @@ public class Teacher implements Serializable {
     @GeneratedValue(strategy = GenerationType.SEQUENCE)
     private Long id;
 
-    @NotBlank
     @Column(nullable = false, unique = true)
     private String name;
 
     @RestResource(exported = false)
     @OneToMany(mappedBy = "teacher")
-    private Set<Subject> subjects = new HashSet<>();
+    private Set<Group> groups = new HashSet<>();
 }
