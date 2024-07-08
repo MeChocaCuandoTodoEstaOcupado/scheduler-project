@@ -3,8 +3,8 @@ package umss.edu.Schedule.periods;
 import lombok.Data;
 import umss.edu.Schedule.groups.Group;
 
-import javax.persistence.*;
-import javax.validation.constraints.NotBlank;
+import jakarta.persistence.*;
+import jakarta.validation.constraints.NotBlank;
 import java.io.Serializable;
 import java.time.DayOfWeek;
 import java.util.Date;

@@ -7,7 +7,7 @@ import umss.edu.Schedule.periods.Period;
 import umss.edu.Schedule.subject.Subject;
 import umss.edu.Schedule.teachers.Teacher;
 
-import javax.persistence.*;
+import jakarta.persistence.*;
 import java.io.Serializable;
 import java.util.HashSet;
 import java.util.Set;

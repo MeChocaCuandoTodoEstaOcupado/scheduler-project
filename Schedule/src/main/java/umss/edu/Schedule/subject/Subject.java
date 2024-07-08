@@ -6,8 +6,8 @@ import org.springframework.data.rest.core.annotation.RestResource;
 import umss.edu.Schedule.groups.Group;
 import umss.edu.Schedule.teachers.Teacher;
 
-import javax.persistence.*;
-import javax.validation.constraints.NotBlank;
+import jakarta.persistence.*;
+import jakarta.validation.constraints.NotBlank;
 import java.io.Serializable;
 import java.util.HashSet;
 import java.util.Set;
