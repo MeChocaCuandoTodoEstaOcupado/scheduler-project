@@ -11,11 +11,11 @@ import java.util.function.Function;
 
 import static java.util.Objects.requireNonNull;
 
-public class Organizer implements Problem<ISeq<Group>, EnumGene<Group>, Integer> {
-    private int numberOfSubjects = 6;
-    private final ISeq<Group> _points;
+public class Organizer implements Problem<ISeq<SimpleGroup>, EnumGene<SimpleGroup>, Integer> {
+    private int numberOfSubjects = 5;
+    private final ISeq<SimpleGroup> _points;
 
-    public Organizer(final ISeq<Group> points) {
+    public Organizer(final ISeq<SimpleGroup> points) {
         _points = requireNonNull(points);
     }
     public void setNumberOfSubjects(int numberOfSubjects) {
@@ -23,17 +23,17 @@ public class Organizer implements Problem<ISeq<Group>, EnumGene<Group>, Integer>
     }
 
     @Override
-    public Codec<ISeq<Group>, EnumGene<Group>> codec() {
+    public Codec<ISeq<SimpleGroup>, EnumGene<SimpleGroup>> codec() {
         return Codecs.ofSubSet(_points, numberOfSubjects);
     }
 
     @Override
-    public Function<ISeq<Group>, Integer> fitness() {
-        return horario ->{
-            int a = 1;
-            for (Group mat: horario
-            ) {
-                a += 1;
+    public Function<ISeq<SimpleGroup>, Integer> fitness() {
+        return groups -> {
+            int a = 0;
+            for (SimpleGroup group: groups) {
+                a += group.checkIntersections(groups);
+                a += group.checkSameSubject(groups);
             }
             return -a;
         };
