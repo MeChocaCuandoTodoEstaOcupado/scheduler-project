@@ -1,21 +1,19 @@
-package umss.edu.Schedule.groups;
+package umss.edu.schedule.groups;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RestController;
-import umss.edu.Schedule.EvolverCore.Evolver;
-import umss.edu.Schedule.EvolverCore.SimpleGroup;
-import umss.edu.Schedule.EvolverCore.SimplePeriod;
-import umss.edu.Schedule.periods.Period;
-import umss.edu.Schedule.periods.PeriodRepository;
-import umss.edu.Schedule.subject.Subject;
-import umss.edu.Schedule.subject.SubjectRepository;
+import umss.edu.schedule.evolver_core.Evolver;
+import umss.edu.schedule.evolver_core.SimpleGroup;
+import umss.edu.schedule.evolver_core.SimplePeriod;
+import umss.edu.schedule.periods.Period;
+import umss.edu.schedule.periods.PeriodRepository;
+import umss.edu.schedule.subject.Subject;
+import umss.edu.schedule.subject.SubjectRepository;
 
 import java.io.IOException;
 import java.util.ArrayList;
-import java.util.Collection;
-import java.util.HashSet;
 
 @RestController
 public class GroupController {
@@ -44,8 +42,10 @@ public class GroupController {
             }
         }
 
-        var a = Evolver.evolve(groupsSelected, 5).genotype().chromosome();
-        a.stream().forEach(
+        var a = Evolver.evolve(groupsSelected, 5);
+        System.out.println("Best:");
+        System.out.println(a.fitness());
+        a.genotype().chromosome().stream().forEach(
                 g -> { System.out.println(g.allele()); }
         );
         return "hello";

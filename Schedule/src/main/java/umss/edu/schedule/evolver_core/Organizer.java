@@ -1,12 +1,12 @@
-package umss.edu.Schedule.EvolverCore;
+package umss.edu.schedule.evolver_core;
 
 import io.jenetics.EnumGene;
 import io.jenetics.engine.Codec;
 import io.jenetics.engine.Codecs;
 import io.jenetics.engine.Problem;
 import io.jenetics.util.ISeq;
-import umss.edu.Schedule.groups.Group;
 
+import java.util.ArrayList;
 import java.util.function.Function;
 
 import static java.util.Objects.requireNonNull;
@@ -32,10 +32,12 @@ public class Organizer implements Problem<ISeq<SimpleGroup>, EnumGene<SimpleGrou
         return groups -> {
             int a = 0;
             for (SimpleGroup group: groups) {
-                a += group.checkIntersections(groups);
-                a += group.checkSameSubject(groups);
+                var copy = new ArrayList<SimpleGroup>(groups.asList());
+                copy.remove(group);
+                a += group.checkIntersections(copy);
+                a += group.checkSameSubject(copy);
             }
-            return -a;
+            return a;
         };
     }
 }

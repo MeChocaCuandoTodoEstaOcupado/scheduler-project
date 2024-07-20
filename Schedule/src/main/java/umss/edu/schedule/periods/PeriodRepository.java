@@ -1,4 +1,4 @@
-package umss.edu.Schedule.periods;
+package umss.edu.schedule.periods;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.rest.core.annotation.RepositoryRestResource;

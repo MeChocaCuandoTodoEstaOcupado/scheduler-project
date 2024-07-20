@@ -1,10 +1,10 @@
-package umss.edu.Schedule.periods;
+package umss.edu.schedule.periods;
 
 import lombok.Data;
-import umss.edu.Schedule.groups.Group;
+import umss.edu.schedule.groups.Group;
 
 import jakarta.persistence.*;
-import jakarta.validation.constraints.NotBlank;
+
 import java.io.Serializable;
 import java.time.DayOfWeek;
 import java.util.Date;

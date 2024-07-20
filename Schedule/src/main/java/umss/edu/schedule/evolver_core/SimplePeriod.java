@@ -1,4 +1,4 @@
-package umss.edu.Schedule.EvolverCore;
+package umss.edu.schedule.evolver_core;
 
 
 import java.time.DayOfWeek;
@@ -19,9 +19,10 @@ public class SimplePeriod {
         if (this == o) return true;
         if (!(o instanceof SimplePeriod period)) return false;
 
-        return (startTime.getTime() >= period.endTime.getTime() ||
-                period.startTime.getTime() >= endTime.getTime()) &&
-                day.equals(period.day);
+        return ((startTime.getTime() < period.endTime.getTime() && endTime.getTime() > period.endTime.getTime()) ||
+                (period.startTime.getTime() < endTime.getTime() && period.endTime.getTime() > endTime.getTime()) ||
+                (period.startTime.getTime() == startTime.getTime() || period.endTime.getTime() == endTime.getTime())&&
+                day.equals(period.day));
     }
 
     @Override

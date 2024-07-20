@@ -1,4 +1,4 @@
-package umss.edu.Schedule.groups;
+package umss.edu.schedule.groups;
 
 import lombok.Data;
 

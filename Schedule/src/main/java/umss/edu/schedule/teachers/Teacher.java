@@ -1,12 +1,11 @@
-package umss.edu.Schedule.teachers;
+package umss.edu.schedule.teachers;
 
 import lombok.Data;
 import org.springframework.data.rest.core.annotation.RestResource;
-import umss.edu.Schedule.groups.Group;
-import umss.edu.Schedule.subject.Subject;
+import umss.edu.schedule.groups.Group;
 
 import jakarta.persistence.*;
-import jakarta.validation.constraints.NotBlank;
+
 import java.io.Serializable;
 import java.util.HashSet;
 import java.util.Set;

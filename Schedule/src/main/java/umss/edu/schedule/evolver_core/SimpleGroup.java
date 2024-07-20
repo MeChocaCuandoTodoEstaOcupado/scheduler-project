@@ -1,10 +1,9 @@
-package umss.edu.Schedule.EvolverCore;
+package umss.edu.schedule.evolver_core;
 
-
-import io.jenetics.util.ISeq;
 
 import java.util.ArrayList;
 import java.util.Collection;
+import java.util.List;
 import java.util.Objects;
 
 public class SimpleGroup {
@@ -34,22 +33,22 @@ public class SimpleGroup {
         periods.addAll(ps);
     }
 
-    public  int checkIntersections(ISeq<SimpleGroup> groups) {
+    public  int checkIntersections(List<SimpleGroup> groups) {
         int result = 0;
         for(SimpleGroup group: groups) {
             for(SimplePeriod period: group.periods) {
                 for(SimplePeriod p: this.periods) {
-                    result = p.intersect(period)? result : result+1;
+                    result = p.intersect(period)? result-1 : result;
                 }
             }
         }
         return result;
     }
 
-    public int checkSameSubject(ISeq<SimpleGroup> groups) {
+    public int checkSameSubject(List<SimpleGroup> groups) {
         int result = 0;
         for(SimpleGroup group: groups) {
-            result = Objects.equals(this.getSubject(), group.getSubject()) ? result - (groups.length() * 3) : result;
+            result = Objects.equals(this.getSubject(), group.getSubject()) ? result - 400 : result;
         }
         return result;
     }
@@ -59,5 +58,13 @@ public class SimpleGroup {
         return "Grupo { materia:"+ this.subject +
                 " periodos= " + this.periods +
                 '}';
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        if (this == obj) return true;
+        if (!(obj instanceof SimpleGroup group)) return false;
+
+        return this.id.equals(group.id);
     }
 }

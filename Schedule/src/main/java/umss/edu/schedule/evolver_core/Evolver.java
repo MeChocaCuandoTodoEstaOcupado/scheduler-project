@@ -1,10 +1,10 @@
-package umss.edu.Schedule.EvolverCore;
+package umss.edu.schedule.evolver_core;
 
 import io.jenetics.*;
 import io.jenetics.engine.Engine;
 import io.jenetics.engine.EvolutionStatistics;
+import io.jenetics.engine.Limits;
 import io.jenetics.util.ISeq;
-import umss.edu.Schedule.groups.Group;
 
 import java.io.IOException;
 import java.util.List;
@@ -21,7 +21,7 @@ public class Evolver {
                 new Organizer(materias);
         tsm.setNumberOfSubjects(numSubjects);
         final Engine<EnumGene<SimpleGroup>, Integer> engine = Engine.builder(tsm)
-                .optimize(Optimize.MINIMUM)
+                .optimize(Optimize.MAXIMUM)
                 .alterers(
                         new SwapMutator<>(0.15),
                         new PartiallyMatchedCrossover<>(0.15))
@@ -30,7 +30,8 @@ public class Evolver {
         statistics = EvolutionStatistics.ofNumber();
 
         final Phenotype<EnumGene<SimpleGroup>, Integer> best = engine.stream()
-                .limit(2_000)
+                .limit(Limits.byFitnessThreshold(0))
+                .limit(2000)
                 .peek(statistics)
                 .collect(toBestPhenotype());
         System.out.println(statistics);
