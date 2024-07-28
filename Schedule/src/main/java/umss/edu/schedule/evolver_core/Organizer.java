@@ -12,6 +12,12 @@ import java.util.function.Function;
 import static java.util.Objects.requireNonNull;
 
 
+/**
+ * Organizer represents the problem that contains the fitness function that will define if a set of groups is optimal
+ *
+ * @author Nicolas Rios
+ *
+ */
 public class Organizer implements Problem<ISeq<SimpleGroup>, EnumGene<SimpleGroup>, Integer> {
   private int numberOfSubjects = 5;
   private final ISeq<SimpleGroup> _points;
@@ -29,6 +35,12 @@ public class Organizer implements Problem<ISeq<SimpleGroup>, EnumGene<SimpleGrou
     return Codecs.ofSubSet(_points, numberOfSubjects);
   }
 
+  /**
+   * override fitness function
+   * the fitness of a group will be defined depending on the preference defined
+   *
+   * @return a function to use to define fitness
+   */
   @Override
   public Function<ISeq<SimpleGroup>, Integer> fitness() {
     return groups -> {
@@ -36,8 +48,8 @@ public class Organizer implements Problem<ISeq<SimpleGroup>, EnumGene<SimpleGrou
       for (SimpleGroup group : groups) {
         var copy = new ArrayList<SimpleGroup>(groups.asList());
         copy.remove(group);
-        a += group.checkIntersections(copy);
-        a += group.checkSameSubject(copy);
+        a -= group.checkIntersections(copy);
+        a -= group.checkSameSubject(copy) * 400;
       }
       return a;
     };

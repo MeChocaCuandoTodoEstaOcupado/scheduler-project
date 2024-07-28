@@ -16,7 +16,12 @@ import java.io.IOException;
 import java.util.ArrayList;
 import java.util.List;
 
-
+/**
+ * Group controller containing customize rest api endpoints
+ *
+ * @author Nicolas Rios
+ *
+ */
 @RestController
 public class GroupController {
 
@@ -27,8 +32,13 @@ public class GroupController {
   @Autowired
   private PeriodRepository periodRepository;
 
+  /**
+   * rest endpoint to calculate recommended optimal groups given student preferences
+   * @param preferences student preference to use to find optimal schedule of group
+   * @return List of groups that represent optimal schedule
+   */
   @PostMapping("/groups/exec/generateRecommendation")
-  public List<Group> getRecommendation(@RequestBody StudentPreference preferences) throws IOException {
+  public List<Group> getRecommendation(@RequestBody StudentPreference preferences) {
     var subjectsSelected = subjectRepository.findAllById(preferences.getSubjects());
     var groupsSelected = new ArrayList<SimpleGroup>();
     for (Subject subject : subjectsSelected) {

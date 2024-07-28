@@ -6,6 +6,13 @@ import java.util.List;
 import java.util.Objects;
 
 
+/**
+ * Basic class to represent a plain group
+ * used to be compatible and more optimal for the evolution process
+ *
+ * @author Nicolas Rios
+ *
+ */
 public class SimpleGroup {
   private Long id;
   private Integer number;
@@ -37,22 +44,32 @@ public class SimpleGroup {
     periods.addAll(ps);
   }
 
+  /**
+   * Verify if this group have periods that intersect with the given groups periods
+   * @param groups a list of SimpleGroup to compare with
+   * @return an int value that represent the amount of intersections between periods found
+   */
   public int checkIntersections(List<SimpleGroup> groups) {
     int result = 0;
     for (SimpleGroup group : groups) {
       for (SimplePeriod period : group.periods) {
         for (SimplePeriod p : this.periods) {
-          result = p.intersect(period) ? result - 1 : result;
+          result = p.intersect(period) ? result + 1 : result;
         }
       }
     }
     return result;
   }
 
+  /**
+   * Verify if the group have the same subject with the given groups
+   * @param groups a list of SimpleGroup to compare with
+   * @return an int value that represent the amount of groups with the same subject
+   */
   public int checkSameSubject(List<SimpleGroup> groups) {
     int result = 0;
     for (SimpleGroup group : groups) {
-      result = Objects.equals(this.getSubject(), group.getSubject()) ? result - 400 : result;
+      result = Objects.equals(this.getSubject(), group.getSubject()) ? result + 1 : result;
     }
     return result;
   }

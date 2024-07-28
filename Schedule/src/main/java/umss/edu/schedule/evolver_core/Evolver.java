@@ -11,12 +11,23 @@ import java.util.List;
 
 import static io.jenetics.engine.EvolutionResult.toBestPhenotype;
 
-
+/**
+ * Evolver class is in charge of generate the evolution of process of the groups and store the statistics
+ *
+ * @author Nicolas Rios
+ *
+ */
 public class Evolver {
   static EvolutionStatistics<Integer, ?> statistics;
-  static byte[] json = {};
 
-  public static Phenotype<EnumGene<SimpleGroup>, Integer> evolve(List<SimpleGroup> groups, int numSubjects) throws IOException {
+  /**
+   * Use GA evolution to return best groups of subjects
+   *
+   * @param groups the valid groups to send to evolve
+   * @param numSubjects the size of the list of groups that will have the result
+   * @return The best found phenotype/list of groups after send to evolve
+   */
+  public static Phenotype<EnumGene<SimpleGroup>, Integer> evolve(List<SimpleGroup> groups, int numSubjects) {
 
     ISeq<SimpleGroup> subjectGroups = ISeq.of(groups);
     final Organizer tsm =

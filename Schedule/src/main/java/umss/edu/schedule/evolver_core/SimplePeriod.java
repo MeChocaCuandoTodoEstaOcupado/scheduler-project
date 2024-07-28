@@ -4,6 +4,13 @@ import java.time.DayOfWeek;
 import java.util.Date;
 
 
+/**
+ * Basic class to represent a plain group period
+ * used to be compatible and more optimal for the evolution process
+ *
+ * @author Nicolas Rios
+ *
+ */
 public class SimplePeriod {
   private DayOfWeek day;
   private Date startTime;
@@ -15,6 +22,11 @@ public class SimplePeriod {
     this.endTime = endTime;
   }
 
+  /**
+   * Verify if the period range of time intersect with another period
+   * @param period period to compare
+   * @return boolean value true if the periods intersects
+   */
   public boolean intersect(SimplePeriod period) {
 
     return ((startTime.getTime() < period.endTime.getTime() && endTime.getTime() > period.endTime.getTime()) ||
