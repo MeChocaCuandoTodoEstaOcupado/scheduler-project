@@ -14,40 +14,44 @@ import umss.edu.schedule.subject.SubjectRepository;
 
 import java.io.IOException;
 import java.util.ArrayList;
+import java.util.List;
+
 
 @RestController
 public class GroupController {
 
-    @Autowired
-    private SubjectRepository subjectRepository;
-    @Autowired
-    private GroupRepository groupRepository;
-    @Autowired
-    private PeriodRepository periodRepository;
+  @Autowired
+  private SubjectRepository subjectRepository;
+  @Autowired
+  private GroupRepository groupRepository;
+  @Autowired
+  private PeriodRepository periodRepository;
 
-    @PostMapping("/groups/exec/generateRecommendation")
-    public String getRecommendation(@RequestBody StudentPreference preferences) throws IOException {
-        var subjectsSelected = subjectRepository.findAllById(preferences.getSubjects());
-        var groupsSelected = new ArrayList<SimpleGroup>();
-        for (Subject subject : subjectsSelected) {
-            var groups = groupRepository.findAllBySubjectId(subject.getId());
-            for (Group group: groups) {
-                Long teacherId = group.getTeacher() == null ? 0 : group.getTeacher().getId();
-                var simpleGroup = new SimpleGroup(group.getId(), group.getNumber(),
-                        group.getSubject().getId(), teacherId);
-                var periods = periodRepository.findAllByGroupId(subject.getId());
-                for (Period p: periods)
-                    simpleGroup.addPeriod(new SimplePeriod(p.getDay(), p.getStartTime(), p.getEndTime()));
-                groupsSelected.add(simpleGroup);
-            }
-        }
-
-        var a = Evolver.evolve(groupsSelected, 5);
-        System.out.println("Best:");
-        System.out.println(a.fitness());
-        a.genotype().chromosome().stream().forEach(
-                g -> { System.out.println(g.allele()); }
-        );
-        return "hello";
+  @PostMapping("/groups/exec/generateRecommendation")
+  public List<Group> getRecommendation(@RequestBody StudentPreference preferences) throws IOException {
+    var subjectsSelected = subjectRepository.findAllById(preferences.getSubjects());
+    var groupsSelected = new ArrayList<SimpleGroup>();
+    for (Subject subject : subjectsSelected) {
+      var groups = groupRepository.findAllBySubjectId(subject.getId());
+      for (Group group : groups) {
+        Long teacherId = group.getTeacher() == null ? 0 : group.getTeacher().getId();
+        var simpleGroup = new SimpleGroup(group.getId(), group.getNumber(),
+            group.getSubject().getId(), teacherId);
+        var periods = periodRepository.findAllByGroupId(subject.getId());
+        for (Period p : periods)
+          simpleGroup.addPeriod(new SimplePeriod(p.getDay(), p.getStartTime(), p.getEndTime()));
+        groupsSelected.add(simpleGroup);
+      }
     }
+
+    var a = Evolver.evolve(groupsSelected, 5);
+    System.out.println("Best:");
+    System.out.println(a.fitness());
+    List<Long> result = a.genotype().chromosome().stream()
+        .mapToLong(g -> {
+          return g.allele().getId();
+        }).boxed().toList();
+
+    return groupRepository.findAllById(result);
+  }
 }

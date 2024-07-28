@@ -15,14 +15,14 @@ import java.util.Set;
 @Data
 public class Teacher implements Serializable {
 
-    @Id
-    @GeneratedValue(strategy = GenerationType.SEQUENCE)
-    private Long id;
+  @Id
+  @GeneratedValue(strategy = GenerationType.SEQUENCE)
+  private Long id;
 
-    @Column(nullable = false, unique = true)
-    private String name;
+  @Column(nullable = false, unique = true)
+  private String name;
 
-    @RestResource(exported = false)
-    @OneToMany(mappedBy = "teacher")
-    private Set<Group> groups = new HashSet<>();
+  @RestResource(exported = false)
+  @OneToMany(mappedBy = "teacher")
+  private Set<Group> groups = new HashSet<>();
 }
