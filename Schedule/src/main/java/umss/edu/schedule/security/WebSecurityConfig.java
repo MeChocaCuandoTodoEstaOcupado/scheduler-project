@@ -15,8 +15,7 @@ import org.springframework.security.web.SecurityFilterChain;
 public class WebSecurityConfig {
   @Bean
   public SecurityFilterChain applicationSecurity(HttpSecurity http) throws Exception {
-    http.cors(AbstractHttpConfigurer::disable)
-        .csrf(AbstractHttpConfigurer::disable)
+    http.csrf(AbstractHttpConfigurer::disable)
         .securityMatcher("/**") // map current config to given resource path
         .sessionManagement(sessionManagementConfigurer
             -> sessionManagementConfigurer.sessionCreationPolicy(SessionCreationPolicy.STATELESS))

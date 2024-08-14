@@ -1,6 +1,8 @@
 package umss.edu.schedule.periods;
 
+import lombok.AccessLevel;
 import lombok.Data;
+import lombok.Getter;
 import umss.edu.schedule.groups.Group;
 
 import jakarta.persistence.*;
@@ -31,5 +33,6 @@ public class Period implements Serializable {
 
   @ManyToOne()
   @JoinColumn(name = "group_id", referencedColumnName = "id")
+  @Getter(AccessLevel.NONE)
   private Group group;
 }
