@@ -10,4 +10,7 @@ import java.util.Set;
 @Data
 public class StudentPreference implements Serializable {
   private Set<Long> subjects = new HashSet<>();
+  private int numberOfSubjects;
+  private Set<String> prioritizedGroups = new HashSet<>();
+  private boolean prioritizeGaps = false;
 }

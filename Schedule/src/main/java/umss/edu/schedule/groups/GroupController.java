@@ -43,30 +43,59 @@ public class GroupController {
   @PostMapping("/groups/exec/generateRecommendation")
   public List<Group> getRecommendation(@RequestBody StudentPreference preferences) {
     var subjectsSelected = subjectRepository.findAllById(preferences.getSubjects());
+    List<String[]> prioritized = new ArrayList<>();
     var groupsSelected = new ArrayList<SimpleGroup>();
+    for (String group : preferences.getPrioritizedGroups()) {
+      try {
+        var ids = group.split(":");
+        prioritized.add(ids);
+      } catch (Exception e) { System.out.println(e);}
+    }
     for (Subject subject : subjectsSelected) {
       var groups = groupRepository.findAllBySubjectId(subject.getId());
+      boolean havePriorityGroups = false;
+      if (prioritized.stream().anyMatch(p -> subject.getId().equals(Long.valueOf(p[1])) &&
+          p[2].equals("0"))) {
+        havePriorityGroups = true;
+      }
       for (Group group : groups) {
+        if (prioritized.stream().anyMatch(p -> Long.valueOf(p[0]).equals(group.getId()) &&
+            subject.getId().equals(Long.valueOf(p[1])) &&
+            p[2].equals("1"))) {
+          continue;
+        }
         Long teacherId = group.getTeacher() == null ? 0 : group.getTeacher().getId();
         var simpleGroup = new SimpleGroup(group.getId(), group.getNumber(),
             group.getSubject().getId(), teacherId);
         var periods = periodRepository.findAllByGroupId(group.getId());
         for (Period p : periods)
           simpleGroup.addPeriod(new SimplePeriod(p.getDay(), p.getStartTime(), p.getEndTime()));
+        if (havePriorityGroups) {
+          simpleGroup.setCheckPriority(true);
+        }
+        if (prioritized.stream().anyMatch(p -> Long.valueOf(p[0]).equals(group.getId()) &&
+            subject.getId().equals(Long.valueOf(p[1])) &&
+            p[2].equals("0"))) {
+          simpleGroup.setPriority(true);
+        }
         groupsSelected.add(simpleGroup);
       }
     }
+    int numSubjects = Math.max(preferences.getNumberOfSubjects(), subjectsSelected.size());
+    boolean prioritizeGaps = preferences.isPrioritizeGaps();
 
-    var a = Evolver.evolve(groupsSelected, 5);
+    var best = Evolver.evolve(groupsSelected, numSubjects);
     System.out.println("Best:");  
-    System.out.println(a.fitness());
-    List<Long> result = a.genotype().chromosome().stream()
+    System.out.println(best.fitness());
+    List<Long> result = best.genotype().chromosome().stream()
         .mapToLong(g -> {
           return g.allele().getId();
         }).boxed().toList();
 
     List<Group> groups = groupRepository.findAllById(result);
-    groups.forEach(group -> {group.setPeriods(new HashSet<>(periodRepository.findAllByGroupId(group.getId())));});
+    groups.forEach(group -> {
+      group.setPeriods(new HashSet<>(periodRepository.findAllByGroupId(group.getId())));
+    });
     return groups;
   }
 }
