@@ -11,6 +11,6 @@ import java.util.Set;
 public class StudentPreference implements Serializable {
   private Set<Long> subjects = new HashSet<>();
   private int numberOfSubjects;
-  private Set<String> prioritizedGroups = new HashSet<>();
-  private boolean prioritizeGaps = false;
+  private Set<GroupPriority> prioritizedGroups = new HashSet<>();
+    private boolean prioritizePeriodGaps = false;
 }

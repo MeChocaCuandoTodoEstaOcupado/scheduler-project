@@ -13,10 +13,10 @@ import umss.edu.schedule.periods.PeriodRepository;
 import umss.edu.schedule.subject.Subject;
 import umss.edu.schedule.subject.SubjectRepository;
 
-import java.io.IOException;
 import java.util.ArrayList;
 import java.util.HashSet;
 import java.util.List;
+import java.util.Set;
 
 /**
  * Group controller containing customize rest api endpoints
@@ -43,25 +43,16 @@ public class GroupController {
   @PostMapping("/groups/exec/generateRecommendation")
   public List<Group> getRecommendation(@RequestBody StudentPreference preferences) {
     var subjectsSelected = subjectRepository.findAllById(preferences.getSubjects());
-    List<String[]> prioritized = new ArrayList<>();
+    Set<GroupPriority> prioritized = preferences.getPrioritizedGroups();
     var groupsSelected = new ArrayList<SimpleGroup>();
-    for (String group : preferences.getPrioritizedGroups()) {
-      try {
-        var ids = group.split(":");
-        prioritized.add(ids);
-      } catch (Exception e) { System.out.println(e);}
-    }
     for (Subject subject : subjectsSelected) {
       var groups = groupRepository.findAllBySubjectId(subject.getId());
-      boolean havePriorityGroups = false;
-      if (prioritized.stream().anyMatch(p -> subject.getId().equals(Long.valueOf(p[1])) &&
-          p[2].equals("0"))) {
-        havePriorityGroups = true;
-      }
+      boolean havePriorityGroups = prioritized.stream().anyMatch(p -> subject.getId().equals(p.getSubjectId()) &&
+          p.getLevel().equals(PriorityLevel.PREFERRED));
       for (Group group : groups) {
-        if (prioritized.stream().anyMatch(p -> Long.valueOf(p[0]).equals(group.getId()) &&
-            subject.getId().equals(Long.valueOf(p[1])) &&
-            p[2].equals("1"))) {
+        if (prioritized.stream().anyMatch(p -> !p.getGroupId().equals(group.getId()) &&
+            subject.getId().equals(p.getSubjectId()) &&
+            p.getLevel().equals(PriorityLevel.REQUIRED))) {
           continue;
         }
         Long teacherId = group.getTeacher() == null ? 0 : group.getTeacher().getId();
@@ -73,16 +64,16 @@ public class GroupController {
         if (havePriorityGroups) {
           simpleGroup.setCheckPriority(true);
         }
-        if (prioritized.stream().anyMatch(p -> Long.valueOf(p[0]).equals(group.getId()) &&
-            subject.getId().equals(Long.valueOf(p[1])) &&
-            p[2].equals("0"))) {
+        if (prioritized.stream().anyMatch(p -> p.getGroupId().equals(group.getId()) &&
+            subject.getId().equals(p.getSubjectId()) &&
+            p.getLevel().equals(PriorityLevel.PREFERRED))) {
           simpleGroup.setPriority(true);
         }
         groupsSelected.add(simpleGroup);
       }
     }
     int numSubjects = Math.max(preferences.getNumberOfSubjects(), subjectsSelected.size());
-    boolean prioritizeGaps = preferences.isPrioritizeGaps();
+    boolean prioritizeGaps = preferences.isPrioritizePeriodGaps();
 
     var best = Evolver.evolve(groupsSelected, numSubjects);
     System.out.println("Best:");  
