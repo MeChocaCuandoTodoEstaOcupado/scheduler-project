@@ -9,4 +9,6 @@ import java.util.Collection;
 @RepositoryRestResource(path = "groups")
 public interface GroupRepository extends JpaRepository<Group, Long> {
   Collection<? extends Group> findAllBySubjectId(Long subjectId);
+
+  Group findByIdAndSubjectId(Long id, Long subjectId);
 }

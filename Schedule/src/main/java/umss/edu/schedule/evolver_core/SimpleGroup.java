@@ -19,6 +19,8 @@ public class SimpleGroup {
   private Long subject;
   private Collection<SimplePeriod> periods;
   private Long teacher;
+  private boolean checkPriority = false;
+  private boolean priority = false;
 
   public SimpleGroup(Long id, Integer number, Long subject, Long teacher) {
     this.id = id;
@@ -87,5 +89,21 @@ public class SimpleGroup {
     if (!(obj instanceof SimpleGroup group)) return false;
 
     return this.id.equals(group.id);
+  }
+
+  public boolean isCheckPriority() {
+    return checkPriority;
+  }
+
+  public boolean isPriority() {
+    return priority;
+  }
+
+  public void setPriority(boolean priority) {
+    this.priority = priority;
+  }
+
+  public void setCheckPriority(boolean checkPriority) {
+    this.checkPriority = checkPriority;
   }
 }
