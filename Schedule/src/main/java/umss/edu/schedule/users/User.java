@@ -6,9 +6,7 @@ import lombok.Data;
 import lombok.Getter;
 import lombok.Setter;
 
-/**
- * This would be JPA managed entity or Mongo document, but for this example it's just a POJO
- */
+
 @Entity
 @Table(name = "USER")
 @Data

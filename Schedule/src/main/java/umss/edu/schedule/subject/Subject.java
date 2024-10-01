@@ -1,6 +1,8 @@
 package umss.edu.schedule.subject;
 
 import lombok.Data;
+import org.springframework.data.rest.core.annotation.RestResource;
+import umss.edu.schedule.degree.Degree;
 import umss.edu.schedule.groups.Group;
 
 import jakarta.persistence.*;
@@ -24,5 +26,10 @@ public class Subject implements Serializable {
 
   @OneToMany(mappedBy = "subject")
   private Set<Group> groups = new HashSet<>();
+
+  @RestResource(exported = false)
+  @ManyToOne()
+  @JoinColumn(name = "degree_id", referencedColumnName = "id")
+  private Degree degree;
 
 }
