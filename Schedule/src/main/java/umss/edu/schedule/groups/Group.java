@@ -9,8 +9,7 @@ import umss.edu.schedule.teachers.Teacher;
 import jakarta.persistence.*;
 
 import java.io.Serializable;
-import java.util.HashSet;
-import java.util.Set;
+import java.util.List;
 
 
 @Entity
@@ -32,7 +31,7 @@ public class Group implements Serializable {
 
   @RestResource(exported = false)
   @OneToMany(mappedBy = "group")
-  private Set<Period> periods = new HashSet<>();
+  private List<Period> periods;
 
   @RestResource(exported = false)
   @ManyToOne()

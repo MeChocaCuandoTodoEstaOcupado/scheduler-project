@@ -79,13 +79,11 @@ public class GroupController {
     System.out.println("Best:");  
     System.out.println(best.fitness());
     List<Long> result = best.genotype().chromosome().stream()
-        .mapToLong(g -> {
-          return g.allele().getId();
-        }).boxed().toList();
+        .mapToLong(g -> g.allele().getId()).boxed().toList();
 
     List<Group> groups = groupRepository.findAllById(result);
     groups.forEach(group -> {
-      group.setPeriods(new HashSet<>(periodRepository.findAllByGroupId(group.getId())));
+      group.setPeriods(new ArrayList<>(periodRepository.findAllByGroupId(group.getId())));
     });
     return groups;
   }

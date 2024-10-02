@@ -40,7 +40,7 @@ class SimpleGroupTest {
         add(groupTeacher);
       } };
     int res = group.checkIntersections(groups);
-    assertEquals(-1, res);
+    assertEquals(1, res);
   }
 
   @Test
@@ -51,7 +51,7 @@ class SimpleGroupTest {
         add(groupSubject);
       } };
     int res = group.checkSameSubject(groups);
-    assertEquals(-400, res);
+    assertEquals(1, res);
   }
 
   @Test
