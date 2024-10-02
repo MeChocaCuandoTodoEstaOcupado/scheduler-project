@@ -4,4 +4,3 @@ public enum PriorityLevel {
   PREFERRED,
   REQUIRED;
 }
-  
