@@ -4,8 +4,7 @@ import jakarta.persistence.*;
 import lombok.Data;
 import umss.edu.schedule.subject.Subject;
 
-import java.util.HashSet;
-import java.util.Set;
+import java.util.List;
 
 @Entity
 @Table(name = "DEGREE")
@@ -22,5 +21,5 @@ public class Degree {
   private String code;
 
   @OneToMany(mappedBy = "degree")
-  private Set<Subject> subjects = new HashSet<>();
+  private List<Subject> subjects;
 }

@@ -1,5 +1,6 @@
 package umss.edu.schedule.teachers;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import lombok.Data;
 import org.springframework.data.rest.core.annotation.RestResource;
 import umss.edu.schedule.groups.Group;
@@ -7,8 +8,7 @@ import umss.edu.schedule.groups.Group;
 import jakarta.persistence.*;
 
 import java.io.Serializable;
-import java.util.HashSet;
-import java.util.Set;
+import java.util.List;
 
 @Entity
 @Table(name = "TEACHER")
@@ -23,6 +23,7 @@ public class Teacher implements Serializable {
   private String name;
 
   @RestResource(exported = false)
+  @JsonIgnore
   @OneToMany(mappedBy = "teacher")
-  private Set<Group> groups = new HashSet<>();
+  private List<Group> groups;
 }
