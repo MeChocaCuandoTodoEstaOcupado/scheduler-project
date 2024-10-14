@@ -12,5 +12,5 @@ public class StudentPreference implements Serializable {
   private Set<Long> subjects = new HashSet<>();
   private int numberOfSubjects;
   private Set<GroupPriority> prioritizedGroups = new HashSet<>();
-    private boolean prioritizePeriodGaps = false;
+  private Issue prioritizeIssue = Issue.INTERSECTIONS;
 }

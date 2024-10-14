@@ -30,7 +30,7 @@ public class AuthService {
         .email(principal.getEmail())
         .roles(principal.getAuthorities().stream().map(GrantedAuthority::getAuthority).toList())
         .build());
-    var user = userRepository.findByEmail(email);
+              var user = userRepository.findByEmail(email);
     return LoginResponse.builder()
         .user(user.get())
         .token(token)
