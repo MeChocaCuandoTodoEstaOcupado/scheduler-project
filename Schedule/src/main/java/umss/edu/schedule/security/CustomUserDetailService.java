@@ -13,16 +13,16 @@ import java.util.List;
 @Component
 @RequiredArgsConstructor
 public class CustomUserDetailService implements UserDetailsService {
-    private final UserService userService;
+  private final UserService userService;
 
-    @Override
-    public UserDetails loadUserByUsername(String username) throws UsernameNotFoundException {
-        var user = userService.findByEmail(username).orElseThrow();
-        return UserPrincipal.builder()
-                .userId(user.getId())
-                .email(user.getEmail())
-                .password(user.getPassword())
-                .authorities(List.of(new SimpleGrantedAuthority(user.getRole().toString())))
-                .build();
-    }
+  @Override
+  public UserDetails loadUserByUsername(String username) throws UsernameNotFoundException {
+    var user = userService.findByEmail(username).orElseThrow();
+    return UserPrincipal.builder()
+      .userId(user.getId())
+      .email(user.getEmail())
+      .password(user.getPassword())
+      .authorities(List.of(new SimpleGrantedAuthority("ROLE_"+user.getRole().toString())))
+      .build();
+  }
 }

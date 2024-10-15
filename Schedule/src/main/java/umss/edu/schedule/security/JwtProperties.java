@@ -12,6 +12,6 @@ import java.time.Duration;
 @Configuration
 @ConfigurationProperties("security.jwt")
 public class JwtProperties {
-    private String secretKey;
-    private Duration tokenDuration;
+  private String secretKey;
+  private Duration tokenDuration;
 }

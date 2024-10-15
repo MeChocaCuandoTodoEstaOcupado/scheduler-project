@@ -8,20 +8,20 @@ import java.util.List;
 
 @Component
 public class JwtToPrincipalConverter {
-    public UserPrincipal convert(DecodedJWT jwt) {
-        var authorityList = getClaimOrEmptyList(jwt, "au").stream()
-                .map(SimpleGrantedAuthority::new)
-                .toList();
+  public UserPrincipal convert(DecodedJWT jwt) {
+    var authorityList = getClaimOrEmptyList(jwt, "au").stream()
+      .map(SimpleGrantedAuthority::new)
+      .toList();
 
-        return UserPrincipal.builder()
-                .userId( Long.parseLong(jwt.getSubject()) )
-                .email( jwt.getClaim("e").asString() )
-                .authorities( authorityList )
-                .build();
-    }
+    return UserPrincipal.builder()
+      .userId( Long.parseLong(jwt.getSubject()) )
+      .email( jwt.getClaim("e").asString() )
+      .authorities( authorityList )
+      .build();
+  }
 
-    private List<String> getClaimOrEmptyList(DecodedJWT jwt, String claim) {
-        if (jwt.getClaim(claim).isNull()) return List.of();
-        return jwt.getClaim(claim).asList(String.class);
-    }
+  private List<String> getClaimOrEmptyList(DecodedJWT jwt, String claim) {
+    if (jwt.getClaim(claim).isNull()) return List.of();
+    return jwt.getClaim(claim).asList(String.class);
+  }
 }

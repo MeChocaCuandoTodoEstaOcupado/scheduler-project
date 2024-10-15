@@ -39,9 +39,11 @@ public class WebSecurityConfig {
         .sessionManagement(sessionManagementConfigurer
             -> sessionManagementConfigurer.sessionCreationPolicy(SessionCreationPolicy.STATELESS))
         .formLogin(AbstractHttpConfigurer::disable)
+        .exceptionHandling(h -> h.authenticationEntryPoint(unauthorizedHandler))
         .authorizeHttpRequests(registry -> registry
             .requestMatchers("/").permitAll()
             .requestMatchers("/auth/login").permitAll()
+            .requestMatchers("/auth/sign-in").permitAll()
             .requestMatchers("/groups/exec/generateRecommendation").authenticated()
             .requestMatchers(HttpMethod.GET).authenticated()
             .requestMatchers(HttpMethod.POST).hasRole("ADMIN")

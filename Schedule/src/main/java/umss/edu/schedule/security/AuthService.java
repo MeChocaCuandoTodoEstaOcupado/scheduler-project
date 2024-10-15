@@ -6,6 +6,7 @@ import org.springframework.security.authentication.AuthenticationManager;
 import org.springframework.security.authentication.UsernamePasswordAuthenticationToken;
 import org.springframework.security.core.GrantedAuthority;
 import org.springframework.security.core.context.SecurityContextHolder;
+import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 import umss.edu.schedule.users.User;
 import umss.edu.schedule.users.UserRepository;
@@ -17,6 +18,8 @@ public class AuthService {
   private final AuthenticationManager authenticationManager;
   @Autowired
   private UserRepository userRepository;
+  @Autowired
+  private PasswordEncoder passwordEncoder;
 
   public LoginResponse attemptLogin(String email, String password) {
     var authentication = authenticationManager.authenticate(
@@ -35,5 +38,14 @@ public class AuthService {
         .user(user.get())
         .token(token)
         .build();
+  }
+
+
+  public User SignInUser(SignInRequest request) {
+    var newUser = new User();
+    newUser.setEmail(request.getEmail());
+    newUser.setPassword(passwordEncoder.encode(request.getPassword()));
+    newUser.setRole(request.getRole());
+    return userRepository.save(newUser);
   }
 }
