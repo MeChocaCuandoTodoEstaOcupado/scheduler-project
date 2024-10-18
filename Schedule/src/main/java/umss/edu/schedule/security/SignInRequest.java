@@ -6,7 +6,7 @@ import umss.edu.schedule.users.Role;
 
 @Getter
 @Builder
-public class SignInRequest {
+public class  SignInRequest {
   private final String email;
   private final String password;
   private final Role role;

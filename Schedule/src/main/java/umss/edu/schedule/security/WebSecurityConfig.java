@@ -43,7 +43,7 @@ public class WebSecurityConfig {
         .authorizeHttpRequests(registry -> registry
             .requestMatchers("/").permitAll()
             .requestMatchers("/auth/login").permitAll()
-            .requestMatchers("/auth/sign-in").permitAll()
+            .requestMatchers("/auth/sign-up").permitAll()
             .requestMatchers("/groups/exec/generateRecommendation").authenticated()
             .requestMatchers(HttpMethod.GET).authenticated()
             .requestMatchers(HttpMethod.POST).hasRole("ADMIN")
