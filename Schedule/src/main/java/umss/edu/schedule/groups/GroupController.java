@@ -72,8 +72,8 @@ public class GroupController {
         groupsSelected.add(simpleGroup);
       }
     }
-    int numSubjects = Math.max(preferences.getNumberOfSubjects(), subjectsSelected.size());
-    boolean prioritizeGaps = preferences.isPrioritizePeriodGaps();
+    int numSubjects = Math.min(preferences.getNumberOfSubjects(), subjectsSelected.size());
+    Issue prioritizeIssue = preferences.getPrioritizeIssue();
 
     var best = Evolver.evolve(groupsSelected, numSubjects);
     System.out.println("Best:");  
