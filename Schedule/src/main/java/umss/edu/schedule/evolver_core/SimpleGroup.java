@@ -15,16 +15,16 @@ import java.util.Objects;
  */
 public class SimpleGroup {
   private Long id;
-  private Integer number;
+  private String code;
   private Long subject;
   private Collection<SimplePeriod> periods;
   private Long teacher;
   private boolean checkPriority = false;
   private boolean priority = false;
 
-  public SimpleGroup(Long id, Integer number, Long subject, Long teacher) {
+  public SimpleGroup(Long id, String code, Long subject, Long teacher) {
     this.id = id;
-    this.number = number;
+    this.code = code;
     this.subject = subject;
     this.teacher = teacher;
     periods = new ArrayList<>();

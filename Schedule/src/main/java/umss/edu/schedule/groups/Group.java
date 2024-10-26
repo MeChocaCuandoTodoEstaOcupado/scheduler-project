@@ -22,7 +22,7 @@ public class Group implements Serializable {
   private Long id;
 
   @Column(nullable = false)
-  private Integer number;
+  private String code;
 
   @RestResource(exported = false)
   @ManyToOne()
