@@ -7,6 +7,7 @@ import umss.edu.schedule.degree.Degree;
 import umss.edu.schedule.groups.Group;
 
 import jakarta.persistence.*;
+import umss.edu.schedule.level.Level;
 
 import java.io.Serializable;
 import java.util.List;
@@ -24,14 +25,17 @@ public class Subject implements Serializable {
   @Column(nullable = false, unique = true)
   private String name;
 
+  @Column(nullable = false, unique = true)
+  private String code;
+
   @OneToMany(mappedBy = "subject")
   @JsonIgnore
   private List<Group> groups;
 
   @RestResource(exported = false)
   @ManyToOne()
-  @JoinColumn(name = "degree_id", referencedColumnName = "id")
+  @JoinColumn(name = "level_id", referencedColumnName = "id")
   @JsonIgnore
-  private Degree degree;
+  private Level level;
 
 }

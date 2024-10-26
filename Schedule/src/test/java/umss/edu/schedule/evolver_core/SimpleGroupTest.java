@@ -23,10 +23,10 @@ class SimpleGroupTest {
   public static void init() {
     p1 = new SimplePeriod(DayOfWeek.MONDAY, new Time(8, 15, 0), new Time(9, 45, 0));
     p2 = new SimplePeriod(DayOfWeek.MONDAY, new Time(9, 45, 0), new Time(11, 15, 0));
-    group = new SimpleGroup(1L, 1, 1L, 1L);
-    group2 = new SimpleGroup(2L, 1, 1L, 1L);
-    groupTeacher = new SimpleGroup(3L, 1, 1L, 2L);
-    groupSubject = new SimpleGroup(4L, 1, 2L, 1L);
+    group = new SimpleGroup(1L, "1", 1L, 1L);
+    group2 = new SimpleGroup(2L, "1", 1L, 1L);
+    groupTeacher = new SimpleGroup(3L, "1", 1L, 2L);
+    groupSubject = new SimpleGroup(4L, "1", 2L, 1L);
   }
 
   @Test

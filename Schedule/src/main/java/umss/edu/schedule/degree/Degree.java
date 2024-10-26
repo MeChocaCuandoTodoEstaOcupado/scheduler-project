@@ -2,6 +2,7 @@ package umss.edu.schedule.degree;
 
 import jakarta.persistence.*;
 import lombok.Data;
+import umss.edu.schedule.level.Level;
 import umss.edu.schedule.subject.Subject;
 
 import java.util.List;
@@ -21,5 +22,5 @@ public class Degree {
   private String code;
 
   @OneToMany(mappedBy = "degree")
-  private List<Subject> subjects;
+  private List<Level> level;
 }
