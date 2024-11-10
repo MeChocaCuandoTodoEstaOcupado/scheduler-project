@@ -22,5 +22,5 @@ public class Degree {
   private String code;
 
   @OneToMany(mappedBy = "degree")
-  private List<Level> level;
+  private List<Level> levels;
 }

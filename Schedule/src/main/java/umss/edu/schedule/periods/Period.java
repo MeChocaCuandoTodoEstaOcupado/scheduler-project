@@ -1,5 +1,6 @@
 package umss.edu.schedule.periods;
 
+import com.fasterxml.jackson.annotation.JsonFormat;
 import com.fasterxml.jackson.annotation.JsonIgnore;
 import lombok.AccessLevel;
 import lombok.Data;
@@ -27,14 +28,16 @@ public class Period implements Serializable {
   private DayOfWeek day;
 
   @Temporal(TemporalType.TIME)
-  private Date startTime;
+  @JsonFormat(pattern="HH:mm:ss")
+  private Date start;
 
   @Temporal(TemporalType.TIME)
-  private Date endTime;
+  @JsonFormat(pattern="HH:mm:ss")
+  private Date end;
 
   @ManyToOne()
   @JsonIgnore
   @JoinColumn(name = "group_id", referencedColumnName = "id")
-  @Getter(AccessLevel.NONE)
+  @Getter(AccessLevel.PACKAGE)
   private Group group;
 }
