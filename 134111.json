@@ -1,0 +1,3740 @@
+{
+    "code": "134111",
+    "name": "LICENCIATURA EN INGENIERIA INFORMATICA",
+    "levels": [
+        {
+            "code": "A",
+            "subjects": [
+                {
+                    "code": "1803001",
+                    "name": "INGLES I",
+                    "groups": [
+                        {
+                            "code": "1",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "8:15:00",
+                                    "end": "9:45:00",
+                                    "duration": 2,
+                                    "room": "617",
+                                    "teacher": {
+                                        "name": "CESPEDES GUIZADA MARIA BENITA"
+                                    }
+                                },
+                                {
+                                    "day": "FRIDAY",
+                                    "start": "8:15:00",
+                                    "end": "9:45:00",
+                                    "duration": 2,
+                                    "room": "691D",
+                                    "teacher": {
+                                        "name": "CESPEDES GUIZADA MARIA BENITA"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "CESPEDES GUIZADA MARIA BENITA"
+                            }
+                        },
+                        {
+                            "code": "2",
+                            "periods": [
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "11:15:00",
+                                    "end": "12:45:00",
+                                    "duration": 2,
+                                    "room": "690D",
+                                    "teacher": {
+                                        "name": "CESPEDES GUIZADA MARIA BENITA"
+                                    }
+                                },
+                                {
+                                    "day": "FRIDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "690D",
+                                    "teacher": {
+                                        "name": "CESPEDES GUIZADA MARIA BENITA"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "CESPEDES GUIZADA MARIA BENITA"
+                            }
+                        },
+                        {
+                            "code": "3",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "644",
+                                    "teacher": {
+                                        "name": "PEETERS ILONAA MAGDA LENA"
+                                    }
+                                },
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "652",
+                                    "teacher": {
+                                        "name": "PEETERS ILONAA MAGDA LENA"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "PEETERS ILONAA MAGDA LENA"
+                            }
+                        },
+                        {
+                            "code": "4",
+                            "periods": [
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "18:45:00",
+                                    "end": "20:15:00",
+                                    "duration": 2,
+                                    "room": "693A",
+                                    "teacher": {
+                                        "name": "GRILO SALVATIERRA MARIA ESTELA"
+                                    }
+                                },
+                                {
+                                    "day": "FRIDAY",
+                                    "start": "18:45:00",
+                                    "end": "20:15:00",
+                                    "duration": 2,
+                                    "room": "625D",
+                                    "teacher": {
+                                        "name": "GRILO SALVATIERRA MARIA ESTELA"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "GRILO SALVATIERRA MARIA ESTELA"
+                            }
+                        },
+                        {
+                            "code": "5",
+                            "periods": [
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "11:15:00",
+                                    "end": "12:45:00",
+                                    "duration": 2,
+                                    "room": "692G",
+                                    "teacher": {
+                                        "name": "CESPEDES GUIZADA MARIA BENITA"
+                                    }
+                                },
+                                {
+                                    "day": "FRIDAY",
+                                    "start": "11:15:00",
+                                    "end": "12:45:00",
+                                    "duration": 2,
+                                    "room": "690C",
+                                    "teacher": {
+                                        "name": "CESPEDES GUIZADA MARIA BENITA"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "CESPEDES GUIZADA MARIA BENITA"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2006063",
+                    "name": "FISICA GENERAL",
+                    "groups": [
+                        {
+                            "code": "2",
+                            "periods": [
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "11:15:00",
+                                    "end": "12:45:00",
+                                    "duration": 2,
+                                    "room": "651",
+                                    "teacher": {
+                                        "name": "VALENZUELA MIRANDA ROBERTO"
+                                    }
+                                },
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "14:15:00",
+                                    "end": "15:45:00",
+                                    "duration": 2,
+                                    "room": "692C",
+                                    "teacher": {
+                                        "name": "VALENZUELA MIRANDA ROBERTO"
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "621",
+                                    "teacher": {
+                                        "name": "FUENTES MIRANDA IVAN"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "VALENZUELA MIRANDA ROBERTO"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2008019",
+                    "name": "ALGEBRA I",
+                    "groups": [
+                        {
+                            "code": "10",
+                            "periods": [
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "617C",
+                                    "teacher": {
+                                        "name": "RODRIGUEZ SEJAS JUAN ANTONIO"
+                                    }
+                                },
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "8:15:00",
+                                    "end": "9:45:00",
+                                    "duration": 2,
+                                    "room": "692C",
+                                    "teacher": {
+                                        "name": "RODRIGUEZ SEJAS JUAN ANTONIO"
+                                    }
+                                },
+                                {
+                                    "day": "FRIDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "692F",
+                                    "teacher": {
+                                        "name": "RODRIGUEZ SEJAS JUAN ANTONIO"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "RODRIGUEZ SEJAS JUAN ANTONIO"
+                            }
+                        },
+                        {
+                            "code": "8",
+                            "periods": [
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "15:45:00",
+                                    "end": "17:15:00",
+                                    "duration": 2,
+                                    "room": "692H",
+                                    "teacher": {
+                                        "name": "GUZMAN ZURITA FREDDY MARCOS"
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "6:45:00",
+                                    "end": "8:15:00",
+                                    "duration": 2,
+                                    "room": "642",
+                                    "teacher": {
+                                        "name": "LEON ROMERO RUPERTO"
+                                    }
+                                },
+                                {
+                                    "day": "FRIDAY",
+                                    "start": "14:15:00",
+                                    "end": "15:45:00",
+                                    "duration": 2,
+                                    "room": "692C",
+                                    "teacher": {
+                                        "name": "LEON ROMERO RUPERTO"
+                                    }
+                                }
+                            ],
+                            "auxiliar": "GUZMAN ZURITA FREDDY MARCOS",
+                            "teacher": {
+                                "name": "LEON ROMERO RUPERTO"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2008054",
+                    "name": "CALCULO I",
+                    "groups": [
+                        {
+                            "code": "10",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "14:15:00",
+                                    "end": "15:45:00",
+                                    "duration": 2,
+                                    "room": "617C",
+                                    "teacher": {
+                                        "name": "MARTINEZ MAIDA AMILCAR SAUL"
+                                    }
+                                },
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "642",
+                                    "teacher": {
+                                        "name": "MARTINEZ MAIDA AMILCAR SAUL"
+                                    }
+                                },
+                                {
+                                    "day": "SATURDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "651",
+                                    "teacher": {
+                                        "name": "MATIAS MARCA VIDAL"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "MARTINEZ MAIDA AMILCAR SAUL"
+                            }
+                        },
+                        {
+                            "code": "11",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "6:45:00",
+                                    "end": "8:15:00",
+                                    "duration": 2,
+                                    "room": "622",
+                                    "teacher": {
+                                        "name": "ROJAS ZURITA RAMIRO"
+                                    }
+                                },
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "8:15:00",
+                                    "end": "9:45:00",
+                                    "duration": 2,
+                                    "room": "631",
+                                    "teacher": {
+                                        "name": "ROJAS ZURITA RAMIRO"
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "8:15:00",
+                                    "end": "9:45:00",
+                                    "duration": 2,
+                                    "room": "692E",
+                                    "teacher": {
+                                        "name": "ROJAS ZURITA RAMIRO"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "ROJAS ZURITA RAMIRO"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2010010",
+                    "name": "INTRODUCCION A LA PROGRAMACION",
+                    "groups": [
+                        {
+                            "code": "1",
+                            "periods": [
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "651",
+                                    "teacher": {
+                                        "name": "SALAZAR SERRUDO CARLA"
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "11:15:00",
+                                    "end": "12:45:00",
+                                    "duration": 2,
+                                    "room": "651",
+                                    "teacher": {
+                                        "name": "SALAZAR SERRUDO CARLA"
+                                    }
+                                },
+                                {
+                                    "day": "FRIDAY",
+                                    "start": "17:15:00",
+                                    "end": "18:45:00",
+                                    "duration": 2,
+                                    "room": "623",
+                                    "teacher": {
+                                        "name": "AUXILIAR POR DESIGNAR"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "SALAZAR SERRUDO CARLA"
+                            }
+                        },
+                        {
+                            "code": "10",
+                            "periods": [
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "692D",
+                                    "teacher": {
+                                        "name": "COSTAS JAUREGUI VLADIMIR ABEL"
+                                    }
+                                },
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "INFLAB",
+                                    "teacher": {
+                                        "name": "COSTAS JAUREGUI VLADIMIR ABEL"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "COSTAS JAUREGUI VLADIMIR ABEL"
+                            }
+                        },
+                        {
+                            "code": "2",
+                            "periods": [
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "17:15:00",
+                                    "end": "18:45:00",
+                                    "duration": 2,
+                                    "room": "617",
+                                    "teacher": {
+                                        "name": "BLANCO COCA LETICIA"
+                                    }
+                                },
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "17:15:00",
+                                    "end": "18:45:00",
+                                    "duration": 2,
+                                    "room": "691B",
+                                    "teacher": {
+                                        "name": "ALURRALDE SANCHEZ ANTONIO"
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "15:45:00",
+                                    "end": "17:15:00",
+                                    "duration": 2,
+                                    "room": "624",
+                                    "teacher": {
+                                        "name": "BLANCO COCA LETICIA"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "BLANCO COCA LETICIA"
+                            }
+                        },
+                        {
+                            "code": "3",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "12:45:00",
+                                    "end": "14:15:00",
+                                    "duration": 2,
+                                    "room": "607",
+                                    "teacher": {
+                                        "name": "USTARIZ VARGAS HERNAN"
+                                    }
+                                },
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "12:45:00",
+                                    "end": "14:15:00",
+                                    "duration": 2,
+                                    "room": "612",
+                                    "teacher": {
+                                        "name": "USTARIZ VARGAS HERNAN"
+                                    }
+                                },
+                                {
+                                    "day": "FRIDAY",
+                                    "start": "12:45:00",
+                                    "end": "14:15:00",
+                                    "duration": 2,
+                                    "room": "624",
+                                    "teacher": {
+                                        "name": "SURRIABRE DICK FREDDY MARCELO"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "USTARIZ VARGAS HERNAN"
+                            }
+                        },
+                        {
+                            "code": "4",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "14:15:00",
+                                    "end": "15:45:00",
+                                    "duration": 2,
+                                    "room": "612",
+                                    "teacher": {
+                                        "name": "VILLARROEL TAPIA HENRY FRANK"
+                                    }
+                                },
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "12:45:00",
+                                    "end": "14:15:00",
+                                    "duration": 2,
+                                    "room": "617",
+                                    "teacher": {
+                                        "name": "VILLARROEL TAPIA HENRY FRANK"
+                                    }
+                                },
+                                {
+                                    "day": "SATURDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "691D",
+                                    "teacher": {
+                                        "name": "VARGAS PINTO ALEJANDRA YESICA"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "VILLARROEL TAPIA HENRY FRANK"
+                            }
+                        },
+                        {
+                            "code": "5",
+                            "periods": [
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "690B",
+                                    "teacher": {
+                                        "name": "MONTANO QUIROGA VICTOR HUGO"
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "623",
+                                    "teacher": {
+                                        "name": "MONTANO QUIROGA VICTOR HUGO"
+                                    }
+                                },
+                                {
+                                    "day": "SATURDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "691C",
+                                    "teacher": {
+                                        "name": "FLORES LEDEZMA SERGIO"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "MONTANO QUIROGA VICTOR HUGO"
+                            }
+                        },
+                        {
+                            "code": "6",
+                            "periods": [
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "612",
+                                    "teacher": {
+                                        "name": "SALAZAR SERRUDO CARLA"
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "617C",
+                                    "teacher": {
+                                        "name": "SALAZAR SERRUDO CARLA"
+                                    }
+                                },
+                                {
+                                    "day": "SATURDAY",
+                                    "start": "8:15:00",
+                                    "end": "9:45:00",
+                                    "duration": 2,
+                                    "room": "691C",
+                                    "teacher": {
+                                        "name": "OPORTO FERNANDEZ EDGAR MARCELO"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "SALAZAR SERRUDO CARLA"
+                            }
+                        },
+                        {
+                            "code": "7",
+                            "periods": [
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "12:45:00",
+                                    "end": "14:15:00",
+                                    "duration": 2,
+                                    "room": "690C",
+                                    "teacher": {
+                                        "name": "ARANCIBIA VALUSKOVA KAROLINA"
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "8:15:00",
+                                    "end": "9:45:00",
+                                    "duration": 2,
+                                    "room": "691F",
+                                    "teacher": {
+                                        "name": "FLORES VILLARROEL CORINA"
+                                    }
+                                },
+                                {
+                                    "day": "FRIDAY",
+                                    "start": "8:15:00",
+                                    "end": "9:45:00",
+                                    "duration": 2,
+                                    "room": "691E",
+                                    "teacher": {
+                                        "name": "FLORES VILLARROEL CORINA"
+                                    }
+                                }
+                            ],
+                            "auxiliar": "ARANCIBIA VALUSKOVA KAROLINA",
+                            "teacher": {
+                                "name": "FLORES VILLARROEL CORINA"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "code": "B",
+            "subjects": [
+                {
+                    "code": "1803002",
+                    "name": "INGLES II",
+                    "groups": [
+                        {
+                            "code": "1",
+                            "periods": [
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "644A",
+                                    "teacher": {
+                                        "name": "PEETERS ILONAA MAGDA LENA"
+                                    }
+                                },
+                                {
+                                    "day": "SATURDAY",
+                                    "start": "8:15:00",
+                                    "end": "9:45:00",
+                                    "duration": 2,
+                                    "room": "692B",
+                                    "teacher": {
+                                        "name": "PEETERS ILONAA MAGDA LENA"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "PEETERS ILONAA MAGDA LENA"
+                            }
+                        },
+                        {
+                            "code": "2",
+                            "periods": [
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "691B",
+                                    "teacher": {
+                                        "name": "PEETERS ILONAA MAGDA LENA"
+                                    }
+                                },
+                                {
+                                    "day": "FRIDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "691C",
+                                    "teacher": {
+                                        "name": "PEETERS ILONAA MAGDA LENA"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "PEETERS ILONAA MAGDA LENA"
+                            }
+                        },
+                        {
+                            "code": "3",
+                            "periods": [
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "11:15:00",
+                                    "end": "12:45:00",
+                                    "duration": 2,
+                                    "room": "644",
+                                    "teacher": {
+                                        "name": "PEETERS ILONAA MAGDA LENA"
+                                    }
+                                },
+                                {
+                                    "day": "SATURDAY",
+                                    "start": "6:45:00",
+                                    "end": "8:15:00",
+                                    "duration": 2,
+                                    "room": "691F",
+                                    "teacher": {
+                                        "name": "PEETERS ILONAA MAGDA LENA"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "PEETERS ILONAA MAGDA LENA"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2008022",
+                    "name": "ALGEBRA II",
+                    "groups": [
+                        {
+                            "code": "6",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "12:45:00",
+                                    "end": "14:15:00",
+                                    "duration": 2,
+                                    "room": "624",
+                                    "teacher": {
+                                        "name": "MEDINA GAMBOA JULIO"
+                                    }
+                                },
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "11:15:00",
+                                    "end": "12:45:00",
+                                    "duration": 2,
+                                    "room": "692F",
+                                    "teacher": {
+                                        "name": "MEDINA GAMBOA JULIO"
+                                    }
+                                },
+                                {
+                                    "day": "SATURDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "692B",
+                                    "teacher": {
+                                        "name": "ULUNQUE AGUILAR GEDSON FERNANDO"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "MEDINA GAMBOA JULIO"
+                            }
+                        },
+                        {
+                            "code": "8",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "11:15:00",
+                                    "end": "12:45:00",
+                                    "duration": 2,
+                                    "room": "624",
+                                    "teacher": {
+                                        "name": "OMONTE OJALVO JOSE ROBERTO"
+                                    }
+                                },
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "14:15:00",
+                                    "end": "15:45:00",
+                                    "duration": 2,
+                                    "room": "692D",
+                                    "teacher": {
+                                        "name": "MONTA¥O MEDRANO RICHARD"
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "14:15:00",
+                                    "end": "15:45:00",
+                                    "duration": 2,
+                                    "room": "692B",
+                                    "teacher": {
+                                        "name": "OMONTE OJALVO JOSE ROBERTO"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "OMONTE OJALVO JOSE ROBERTO"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2008056",
+                    "name": "CALCULO II",
+                    "groups": [
+                        {
+                            "code": "6",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "15:45:00",
+                                    "end": "16:30:00",
+                                    "duration": 1,
+                                    "room": "692C",
+                                    "teacher": {
+                                        "name": "GOMEZ VIDAL MICHAEL EDDY"
+                                    }
+                                },
+                                {
+                                    "day": "MONDAY",
+                                    "start": "16:30:00",
+                                    "end": "17:15:00",
+                                    "duration": 1,
+                                    "room": "692C",
+                                    "teacher": {
+                                        "name": "TERRAZAS LOBO JUAN"
+                                    }
+                                },
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "15:00:00",
+                                    "end": "15:45:00",
+                                    "duration": 1,
+                                    "room": "607",
+                                    "teacher": {
+                                        "name": "GOMEZ VIDAL MICHAEL EDDY"
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "14:15:00",
+                                    "end": "15:45:00",
+                                    "duration": 2,
+                                    "room": "693A",
+                                    "teacher": {
+                                        "name": "TERRAZAS LOBO JUAN"
+                                    }
+                                }
+                            ],
+                            "auxiliar": "GOMEZ VIDAL MICHAEL EDDY",
+                            "teacher": {
+                                "name": "TERRAZAS LOBO JUAN"
+                            }
+                        },
+                        {
+                            "code": "7",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "8:15:00",
+                                    "end": "9:45:00",
+                                    "duration": 2,
+                                    "room": "622",
+                                    "teacher": {
+                                        "name": "CATARI RIOS RAUL"
+                                    }
+                                },
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "607",
+                                    "teacher": {
+                                        "name": "CATARI RIOS RAUL"
+                                    }
+                                },
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "693B",
+                                    "teacher": {
+                                        "name": "CATARI RIOS RAUL"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "CATARI RIOS RAUL"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2010003",
+                    "name": "ELEM. DE PROGRAMACION Y ESTRUC. DE DATOS",
+                    "groups": [
+                        {
+                            "code": "1",
+                            "periods": [
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "8:15:00",
+                                    "end": "9:45:00",
+                                    "duration": 2,
+                                    "room": "617C",
+                                    "teacher": {
+                                        "name": "TORRICO BASCOPE ROSEMARY"
+                                    }
+                                },
+                                {
+                                    "day": "FRIDAY",
+                                    "start": "8:15:00",
+                                    "end": "9:45:00",
+                                    "duration": 2,
+                                    "room": "690C",
+                                    "teacher": {
+                                        "name": "TORRICO BASCOPE ROSEMARY"
+                                    }
+                                },
+                                {
+                                    "day": "SATURDAY",
+                                    "start": "11:15:00",
+                                    "end": "12:45:00",
+                                    "duration": 2,
+                                    "room": "691F",
+                                    "teacher": {
+                                        "name": "GUEVARA ROMERO JOSE CARLOS"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "TORRICO BASCOPE ROSEMARY"
+                            }
+                        },
+                        {
+                            "code": "2",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "12:45:00",
+                                    "end": "14:15:00",
+                                    "duration": 2,
+                                    "room": "623",
+                                    "teacher": {
+                                        "name": "BLANCO COCA LETICIA"
+                                    }
+                                },
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "15:45:00",
+                                    "end": "17:15:00",
+                                    "duration": 2,
+                                    "room": "623",
+                                    "teacher": {
+                                        "name": "BLANCO COCA LETICIA"
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "12:45:00",
+                                    "end": "14:15:00",
+                                    "duration": 2,
+                                    "room": "624",
+                                    "teacher": {
+                                        "name": "ALURRALDE SANCHEZ ANTONIO"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "BLANCO COCA LETICIA"
+                            }
+                        },
+                        {
+                            "code": "3",
+                            "periods": [
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "18:45:00",
+                                    "end": "20:15:00",
+                                    "duration": 2,
+                                    "room": "622",
+                                    "teacher": {
+                                        "name": "BLANCO COCA LETICIA"
+                                    }
+                                },
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "6:45:00",
+                                    "end": "8:15:00",
+                                    "duration": 2,
+                                    "room": "691C",
+                                    "teacher": {
+                                        "name": "BLANCO COCA LETICIA"
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "12:45:00",
+                                    "end": "14:15:00",
+                                    "duration": 2,
+                                    "room": "690C",
+                                    "teacher": {
+                                        "name": "FLORES LEDEZMA SERGIO"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "BLANCO COCA LETICIA"
+                            }
+                        },
+                        {
+                            "code": "5",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "12:45:00",
+                                    "end": "14:15:00",
+                                    "duration": 2,
+                                    "room": "691B",
+                                    "teacher": {
+                                        "name": "RODRIGUEZ GUTIERREZ FAVIO"
+                                    }
+                                },
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "14:15:00",
+                                    "end": "15:45:00",
+                                    "duration": 2,
+                                    "room": "691B",
+                                    "teacher": {
+                                        "name": "BLANCO COCA LETICIA"
+                                    }
+                                },
+                                {
+                                    "day": "FRIDAY",
+                                    "start": "8:15:00",
+                                    "end": "9:45:00",
+                                    "duration": 2,
+                                    "room": "607",
+                                    "teacher": {
+                                        "name": "BLANCO COCA LETICIA"
+                                    }
+                                }
+                            ],
+                            "auxiliar": "RODRIGUEZ GUTIERREZ FAVIO",
+                            "teacher": {
+                                "name": "BLANCO COCA LETICIA"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2010013",
+                    "name": "ARQUITECTURA DE COMPUTADORAS I",
+                    "groups": [
+                        {
+                            "code": "1",
+                            "periods": [
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "6:45:00",
+                                    "end": "8:15:00",
+                                    "duration": 2,
+                                    "room": "622",
+                                    "teacher": {
+                                        "name": "ACHA PEREZ SAMUEL"
+                                    }
+                                },
+                                {
+                                    "day": "SATURDAY",
+                                    "start": "6:45:00",
+                                    "end": "8:15:00",
+                                    "duration": 2,
+                                    "room": "623",
+                                    "teacher": {
+                                        "name": "ACHA PEREZ SAMUEL"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "ACHA PEREZ SAMUEL"
+                            }
+                        },
+                        {
+                            "code": "2",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "14:15:00",
+                                    "end": "15:45:00",
+                                    "duration": 2,
+                                    "room": "691B",
+                                    "teacher": {
+                                        "name": "BLANCO COCA LETICIA"
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "14:15:00",
+                                    "end": "15:45:00",
+                                    "duration": 2,
+                                    "room": "624",
+                                    "teacher": {
+                                        "name": "BLANCO COCA LETICIA"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "BLANCO COCA LETICIA"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2010200",
+                    "name": "PROGRAMACION",
+                    "groups": [
+                        {
+                            "code": "1",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "11:15:00",
+                                    "end": "12:45:00",
+                                    "duration": 2,
+                                    "room": "INFLAB",
+                                    "teacher": {
+                                        "name": "TORRICO BASCOPE ROSEMARY"
+                                    }
+                                },
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "6:45:00",
+                                    "end": "8:15:00",
+                                    "duration": 2,
+                                    "room": "INFLAB",
+                                    "teacher": {
+                                        "name": "TORRICO BASCOPE ROSEMARY"
+                                    }
+                                },
+                                {
+                                    "day": "FRIDAY",
+                                    "start": "11:15:00",
+                                    "end": "12:45:00",
+                                    "duration": 2,
+                                    "room": "692A",
+                                    "teacher": {
+                                        "name": "TORRICO BASCOPE ROSEMARY"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "TORRICO BASCOPE ROSEMARY"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "code": "C",
+            "subjects": [
+                {
+                    "code": "2008060",
+                    "name": "CALCULO NUMERICO",
+                    "groups": [
+                        {
+                            "code": "2",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "14:15:00",
+                                    "end": "15:45:00",
+                                    "duration": 2,
+                                    "room": "622",
+                                    "teacher": {
+                                        "name": "JUCHANI BAZUALDO DEMETRIO"
+                                    }
+                                },
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "11:15:00",
+                                    "end": "12:45:00",
+                                    "duration": 2,
+                                    "room": "693A",
+                                    "teacher": {
+                                        "name": "JUCHANI BAZUALDO DEMETRIO"
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "6:45:00",
+                                    "end": "8:15:00",
+                                    "duration": 2,
+                                    "room": "693D",
+                                    "teacher": {
+                                        "name": "JUCHANI BAZUALDO DEMETRIO"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "JUCHANI BAZUALDO DEMETRIO"
+                            }
+                        },
+                        {
+                            "code": "3",
+                            "periods": [
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "15:45:00",
+                                    "end": "17:15:00",
+                                    "duration": 2,
+                                    "room": "644A",
+                                    "teacher": {
+                                        "name": "ZABALAGA MONTANO OSCAR A."
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "15:45:00",
+                                    "end": "17:15:00",
+                                    "duration": 2,
+                                    "room": "693D",
+                                    "teacher": {
+                                        "name": "ZABALAGA MONTANO OSCAR A."
+                                    }
+                                },
+                                {
+                                    "day": "FRIDAY",
+                                    "start": "15:45:00",
+                                    "end": "17:15:00",
+                                    "duration": 2,
+                                    "room": "691C",
+                                    "teacher": {
+                                        "name": "ZABALAGA MONTANO OSCAR A."
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "ZABALAGA MONTANO OSCAR A."
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2008140",
+                    "name": "LOGICA",
+                    "groups": [
+                        {
+                            "code": "1",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "6:45:00",
+                                    "end": "8:15:00",
+                                    "duration": 2,
+                                    "room": "617C",
+                                    "teacher": {
+                                        "name": "HOEPFNER REYNOLDS MAURICIO"
+                                    }
+                                },
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "6:45:00",
+                                    "end": "8:15:00",
+                                    "duration": 2,
+                                    "room": "607",
+                                    "teacher": {
+                                        "name": "HOEPFNER REYNOLDS MAURICIO"
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "14:15:00",
+                                    "end": "15:45:00",
+                                    "duration": 2,
+                                    "room": "693D",
+                                    "teacher": {
+                                        "name": "PEREZ FERREL ROBERTO"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "HOEPFNER REYNOLDS MAURICIO"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2010014",
+                    "name": "ARQUITECTURA DE COMPUTADORAS II",
+                    "groups": [
+                        {
+                            "code": "1",
+                            "periods": [
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "15:45:00",
+                                    "end": "17:15:00",
+                                    "duration": 2,
+                                    "room": "691F",
+                                    "teacher": {
+                                        "name": "AGREDA CORRALES LUIS ROBERTO"
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "17:15:00",
+                                    "end": "18:45:00",
+                                    "duration": 2,
+                                    "room": "692C",
+                                    "teacher": {
+                                        "name": "AGREDA CORRALES LUIS ROBERTO"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "AGREDA CORRALES LUIS ROBERTO"
+                            }
+                        },
+                        {
+                            "code": "2",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "11:15:00",
+                                    "end": "12:45:00",
+                                    "duration": 2,
+                                    "room": "625C",
+                                    "teacher": {
+                                        "name": "AGREDA CORRALES LUIS ROBERTO"
+                                    }
+                                },
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "12:45:00",
+                                    "end": "14:15:00",
+                                    "duration": 2,
+                                    "room": "617",
+                                    "teacher": {
+                                        "name": "AGREDA CORRALES LUIS ROBERTO"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "AGREDA CORRALES LUIS ROBERTO"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2010037",
+                    "name": "TEORIA DE GRAFOS",
+                    "groups": [
+                        {
+                            "code": "1",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "18:45:00",
+                                    "end": "20:15:00",
+                                    "duration": 2,
+                                    "room": "652",
+                                    "teacher": {
+                                        "name": "MONTOYA BURGOS YONY RICHARD"
+                                    }
+                                },
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "14:15:00",
+                                    "end": "15:45:00",
+                                    "duration": 2,
+                                    "room": "692G",
+                                    "teacher": {
+                                        "name": "MONTOYA BURGOS YONY RICHARD"
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "12:45:00",
+                                    "end": "14:15:00",
+                                    "duration": 2,
+                                    "room": "690B",
+                                    "teacher": {
+                                        "name": "AUXILIAR POR DESIGNAR"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "MONTOYA BURGOS YONY RICHARD"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2010041",
+                    "name": "ORGANIZACION Y METODOS",
+                    "groups": [
+                        {
+                            "code": "1",
+                            "periods": [
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "8:15:00",
+                                    "end": "9:45:00",
+                                    "duration": 2,
+                                    "room": "682B",
+                                    "teacher": {
+                                        "name": "CAMACHO DEL CASTILLO INDIRA"
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "8:15:00",
+                                    "end": "9:45:00",
+                                    "duration": 2,
+                                    "room": "681B",
+                                    "teacher": {
+                                        "name": "CAMACHO DEL CASTILLO INDIRA"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "CAMACHO DEL CASTILLO INDIRA"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2010206",
+                    "name": "METODOS Y TECNICAS DE PROGRAMACION",
+                    "groups": [
+                        {
+                            "code": "1",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "8:15:00",
+                                    "end": "9:45:00",
+                                    "duration": 2,
+                                    "room": "691D",
+                                    "teacher": {
+                                        "name": "FLORES VILLARROEL CORINA"
+                                    }
+                                },
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "8:15:00",
+                                    "end": "9:45:00",
+                                    "duration": 2,
+                                    "room": "625D",
+                                    "teacher": {
+                                        "name": "FLORES VILLARROEL CORINA"
+                                    }
+                                },
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "8:15:00",
+                                    "end": "9:45:00",
+                                    "duration": 2,
+                                    "room": "652",
+                                    "teacher": {
+                                        "name": "FLORES VILLARROEL CORINA"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "FLORES VILLARROEL CORINA"
+                            }
+                        },
+                        {
+                            "code": "2",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "8:15:00",
+                                    "end": "9:45:00",
+                                    "duration": 2,
+                                    "room": "690B",
+                                    "teacher": {
+                                        "name": "MANZUR SORIA CARLOS B."
+                                    }
+                                },
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "8:15:00",
+                                    "end": "9:45:00",
+                                    "duration": 2,
+                                    "room": "690B",
+                                    "teacher": {
+                                        "name": "MANZUR SORIA CARLOS B."
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "8:15:00",
+                                    "end": "9:45:00",
+                                    "duration": 2,
+                                    "room": "690B",
+                                    "teacher": {
+                                        "name": "MANZUR SORIA CARLOS B."
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "MANZUR SORIA CARLOS B."
+                            }
+                        },
+                        {
+                            "code": "5",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "11:15:00",
+                                    "end": "12:45:00",
+                                    "duration": 2,
+                                    "room": "691B",
+                                    "teacher": {
+                                        "name": "MONTOYA BURGOS YONY RICHARD"
+                                    }
+                                },
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "12:45:00",
+                                    "end": "14:15:00",
+                                    "duration": 2,
+                                    "room": "652",
+                                    "teacher": {
+                                        "name": "MONTOYA BURGOS YONY RICHARD"
+                                    }
+                                },
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "11:15:00",
+                                    "end": "12:45:00",
+                                    "duration": 2,
+                                    "room": "652",
+                                    "teacher": {
+                                        "name": "MONTOYA BURGOS YONY RICHARD"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "MONTOYA BURGOS YONY RICHARD"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "code": "D",
+            "subjects": [
+                {
+                    "code": "2008029",
+                    "name": "PROBABILIDAD Y ESTADISTICA",
+                    "groups": [
+                        {
+                            "code": "4",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "612",
+                                    "teacher": {
+                                        "name": "OMONTE OJALVO JOSE ROBERTO"
+                                    }
+                                },
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "12:45:00",
+                                    "end": "14:15:00",
+                                    "duration": 2,
+                                    "room": "624",
+                                    "teacher": {
+                                        "name": "OMONTE OJALVO JOSE ROBERTO"
+                                    }
+                                },
+                                {
+                                    "day": "FRIDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "642",
+                                    "teacher": {
+                                        "name": "OMONTE OJALVO JOSE ROBERTO"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "OMONTE OJALVO JOSE ROBERTO"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2010005",
+                    "name": "TALLER DE PROGRAMACION EN BAJO NIVEL",
+                    "groups": [
+                        {
+                            "code": "1",
+                            "periods": [
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "17:15:00",
+                                    "end": "18:45:00",
+                                    "duration": 2,
+                                    "room": "692C",
+                                    "teacher": {
+                                        "name": "MONTECINOS CHOQUE MARCO ANTONIO"
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "12:45:00",
+                                    "end": "14:15:00",
+                                    "duration": 2,
+                                    "room": "642",
+                                    "teacher": {
+                                        "name": "MONTECINOS CHOQUE MARCO ANTONIO"
+                                    }
+                                },
+                                {
+                                    "day": "FRIDAY",
+                                    "start": "17:15:00",
+                                    "end": "18:45:00",
+                                    "duration": 2,
+                                    "room": "607",
+                                    "teacher": {
+                                        "name": "MONTECINOS CHOQUE MARCO ANTONIO"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "MONTECINOS CHOQUE MARCO ANTONIO"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2010015",
+                    "name": "BASE DE DATOS I",
+                    "groups": [
+                        {
+                            "code": "1",
+                            "periods": [
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "12:45:00",
+                                    "end": "14:15:00",
+                                    "duration": 2,
+                                    "room": "691B",
+                                    "teacher": {
+                                        "name": "SALAZAR ANAYA ROSEMARY"
+                                    }
+                                },
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "18:45:00",
+                                    "end": "20:15:00",
+                                    "duration": 2,
+                                    "room": "692E",
+                                    "teacher": {
+                                        "name": "SALAZAR ANAYA ROSEMARY"
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "17:15:00",
+                                    "end": "18:45:00",
+                                    "duration": 2,
+                                    "room": "690B",
+                                    "teacher": {
+                                        "name": "SALAZAR ANAYA ROSEMARY"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "SALAZAR ANAYA ROSEMARY"
+                            }
+                        },
+                        {
+                            "code": "2",
+                            "periods": [
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "6:45:00",
+                                    "end": "8:15:00",
+                                    "duration": 2,
+                                    "room": "661",
+                                    "teacher": {
+                                        "name": "CALANCHA NAVIA BORIS"
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "17:15:00",
+                                    "end": "18:45:00",
+                                    "duration": 2,
+                                    "room": "691B",
+                                    "teacher": {
+                                        "name": "CALANCHA NAVIA BORIS"
+                                    }
+                                },
+                                {
+                                    "day": "FRIDAY",
+                                    "start": "11:15:00",
+                                    "end": "12:45:00",
+                                    "duration": 2,
+                                    "room": "661",
+                                    "teacher": {
+                                        "name": "CALANCHA NAVIA BORIS"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "CALANCHA NAVIA BORIS"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2010018",
+                    "name": "SISTEMAS DE INFORMACION I",
+                    "groups": [
+                        {
+                            "code": "1",
+                            "periods": [
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "11:15:00",
+                                    "end": "12:45:00",
+                                    "duration": 2,
+                                    "room": "617B",
+                                    "teacher": {
+                                        "name": "SALAZAR SERRUDO CARLA"
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "8:15:00",
+                                    "end": "9:45:00",
+                                    "duration": 2,
+                                    "room": "631",
+                                    "teacher": {
+                                        "name": "SALAZAR SERRUDO CARLA"
+                                    }
+                                },
+                                {
+                                    "day": "FRIDAY",
+                                    "start": "8:15:00",
+                                    "end": "9:45:00",
+                                    "duration": 2,
+                                    "room": "690B",
+                                    "teacher": {
+                                        "name": "SALAZAR SERRUDO CARLA"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "SALAZAR SERRUDO CARLA"
+                            }
+                        },
+                        {
+                            "code": "2",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "692B",
+                                    "teacher": {
+                                        "name": "SALAZAR SERRUDO CARLA"
+                                    }
+                                },
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "17:15:00",
+                                    "end": "18:45:00",
+                                    "duration": 2,
+                                    "room": "631",
+                                    "teacher": {
+                                        "name": "SALAZAR SERRUDO CARLA"
+                                    }
+                                },
+                                {
+                                    "day": "FRIDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "692G",
+                                    "teacher": {
+                                        "name": "SALAZAR SERRUDO CARLA"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "SALAZAR SERRUDO CARLA"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2010038",
+                    "name": "PROGRAMACION FUNCIONAL",
+                    "groups": [
+                        {
+                            "code": "1",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "14:15:00",
+                                    "end": "15:45:00",
+                                    "duration": 2,
+                                    "room": "690D",
+                                    "teacher": {
+                                        "name": "APARICIO YUJA TATIANA"
+                                    }
+                                },
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "14:15:00",
+                                    "end": "15:45:00",
+                                    "duration": 2,
+                                    "room": "690D",
+                                    "teacher": {
+                                        "name": "APARICIO YUJA TATIANA"
+                                    }
+                                },
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "14:15:00",
+                                    "end": "15:45:00",
+                                    "duration": 2,
+                                    "room": "617C",
+                                    "teacher": {
+                                        "name": "APARICIO YUJA TATIANA"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "APARICIO YUJA TATIANA"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2010197",
+                    "name": "ALGORITMOS AVANZADOS",
+                    "groups": [
+                        {
+                            "code": "1",
+                            "periods": [
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "6:45:00",
+                                    "end": "8:15:00",
+                                    "duration": 2,
+                                    "room": "691C",
+                                    "teacher": {
+                                        "name": "BLANCO COCA LETICIA"
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "6:45:00",
+                                    "end": "8:15:00",
+                                    "duration": 2,
+                                    "room": "690D",
+                                    "teacher": {
+                                        "name": "BLANCO COCA LETICIA"
+                                    }
+                                },
+                                {
+                                    "day": "FRIDAY",
+                                    "start": "6:45:00",
+                                    "end": "8:15:00",
+                                    "duration": 2,
+                                    "room": "693D",
+                                    "teacher": {
+                                        "name": "BLANCO COCA LETICIA"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "BLANCO COCA LETICIA"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "code": "E",
+            "subjects": [
+                {
+                    "code": "2010016",
+                    "name": "BASE DE DATOS II",
+                    "groups": [
+                        {
+                            "code": "1",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "15:45:00",
+                                    "end": "17:15:00",
+                                    "duration": 2,
+                                    "room": "690D",
+                                    "teacher": {
+                                        "name": "APARICIO YUJA TATIANA"
+                                    }
+                                },
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "15:45:00",
+                                    "end": "17:15:00",
+                                    "duration": 2,
+                                    "room": "691B",
+                                    "teacher": {
+                                        "name": "APARICIO YUJA TATIANA"
+                                    }
+                                },
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "15:45:00",
+                                    "end": "17:15:00",
+                                    "duration": 2,
+                                    "room": "691B",
+                                    "teacher": {
+                                        "name": "APARICIO YUJA TATIANA"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "APARICIO YUJA TATIANA"
+                            }
+                        },
+                        {
+                            "code": "2",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "17:15:00",
+                                    "end": "18:45:00",
+                                    "duration": 2,
+                                    "room": "690D",
+                                    "teacher": {
+                                        "name": "APARICIO YUJA TATIANA"
+                                    }
+                                },
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "17:15:00",
+                                    "end": "18:45:00",
+                                    "duration": 2,
+                                    "room": "691B",
+                                    "teacher": {
+                                        "name": "APARICIO YUJA TATIANA"
+                                    }
+                                },
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "17:15:00",
+                                    "end": "18:45:00",
+                                    "duration": 2,
+                                    "room": "690B",
+                                    "teacher": {
+                                        "name": "APARICIO YUJA TATIANA"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "APARICIO YUJA TATIANA"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2010017",
+                    "name": "TALLER DE SISTEMAS OPERATIVOS",
+                    "groups": [
+                        {
+                            "code": "1",
+                            "periods": [
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "18:45:00",
+                                    "end": "20:15:00",
+                                    "duration": 2,
+                                    "room": "691E",
+                                    "teacher": {
+                                        "name": "HERRERA ACEBEY JOHNNY"
+                                    }
+                                },
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "20:15:00",
+                                    "end": "21:45:00",
+                                    "duration": 2,
+                                    "room": "691F",
+                                    "teacher": {
+                                        "name": "HERRERA ACEBEY JOHNNY"
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "20:15:00",
+                                    "end": "21:45:00",
+                                    "duration": 2,
+                                    "room": "691A",
+                                    "teacher": {
+                                        "name": "HERRERA ACEBEY JOHNNY"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "HERRERA ACEBEY JOHNNY"
+                            }
+                        },
+                        {
+                            "code": "2",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "14:15:00",
+                                    "end": "15:45:00",
+                                    "duration": 2,
+                                    "room": "692B",
+                                    "teacher": {
+                                        "name": "ORELLANA ARAOZ JORGE WALTER"
+                                    }
+                                },
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "693A",
+                                    "teacher": {
+                                        "name": "ORELLANA ARAOZ JORGE WALTER"
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "692G",
+                                    "teacher": {
+                                        "name": "ORELLANA ARAOZ JORGE WALTER"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "ORELLANA ARAOZ JORGE WALTER"
+                            }
+                        },
+                        {
+                            "code": "3",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "6:45:00",
+                                    "end": "8:15:00",
+                                    "duration": 2,
+                                    "room": "632",
+                                    "teacher": {
+                                        "name": "HERRERA ACEBEY JOHNNY"
+                                    }
+                                },
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "6:45:00",
+                                    "end": "8:15:00",
+                                    "duration": 2,
+                                    "room": "690B",
+                                    "teacher": {
+                                        "name": "HERRERA ACEBEY JOHNNY"
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "6:45:00",
+                                    "end": "8:15:00",
+                                    "duration": 2,
+                                    "room": "644A",
+                                    "teacher": {
+                                        "name": "HERRERA ACEBEY JOHNNY"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "HERRERA ACEBEY JOHNNY"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2010022",
+                    "name": "SISTEMAS DE INFORMACION II",
+                    "groups": [
+                        {
+                            "code": "1",
+                            "periods": [
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "11:15:00",
+                                    "end": "12:45:00",
+                                    "duration": 2,
+                                    "room": "691B",
+                                    "teacher": {
+                                        "name": "FLORES SOLIZ JUAN MARCELO"
+                                    }
+                                },
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "11:15:00",
+                                    "end": "12:45:00",
+                                    "duration": 2,
+                                    "room": "691B",
+                                    "teacher": {
+                                        "name": "FLORES SOLIZ JUAN MARCELO"
+                                    }
+                                },
+                                {
+                                    "day": "FRIDAY",
+                                    "start": "6:45:00",
+                                    "end": "8:15:00",
+                                    "duration": 2,
+                                    "room": "690B",
+                                    "teacher": {
+                                        "name": "FLORES SOLIZ JUAN MARCELO"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "FLORES SOLIZ JUAN MARCELO"
+                            }
+                        },
+                        {
+                            "code": "2",
+                            "periods": [
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "6:45:00",
+                                    "end": "8:15:00",
+                                    "duration": 2,
+                                    "room": "690B",
+                                    "teacher": {
+                                        "name": "JALDIN ROSALES K. ROLANDO"
+                                    }
+                                },
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "6:45:00",
+                                    "end": "8:15:00",
+                                    "duration": 2,
+                                    "room": "691B",
+                                    "teacher": {
+                                        "name": "JALDIN ROSALES K. ROLANDO"
+                                    }
+                                },
+                                {
+                                    "day": "SATURDAY",
+                                    "start": "8:15:00",
+                                    "end": "9:45:00",
+                                    "duration": 2,
+                                    "room": "690D",
+                                    "teacher": {
+                                        "name": "JALDIN ROSALES K. ROLANDO"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "JALDIN ROSALES K. ROLANDO"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2010040",
+                    "name": "TEORIA DE AUTOMATAS Y LENG. FORMALES",
+                    "groups": [
+                        {
+                            "code": "1",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "692A",
+                                    "teacher": {
+                                        "name": "MONTANO QUIROGA VICTOR HUGO"
+                                    }
+                                },
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "661",
+                                    "teacher": {
+                                        "name": "MONTANO QUIROGA VICTOR HUGO"
+                                    }
+                                },
+                                {
+                                    "day": "FRIDAY",
+                                    "start": "8:15:00",
+                                    "end": "9:45:00",
+                                    "duration": 2,
+                                    "room": "652",
+                                    "teacher": {
+                                        "name": "MONTANO QUIROGA VICTOR HUGO"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "MONTANO QUIROGA VICTOR HUGO"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2010042",
+                    "name": "GRAFICACION POR COMPUTADORA",
+                    "groups": [
+                        {
+                            "code": "1",
+                            "periods": [
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "20:15:00",
+                                    "end": "21:45:00",
+                                    "duration": 2,
+                                    "room": "661",
+                                    "teacher": {
+                                        "name": "VILLAZON ALCOCER JAIME CHRISTIAN"
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "20:15:00",
+                                    "end": "21:45:00",
+                                    "duration": 2,
+                                    "room": "INFLAB",
+                                    "teacher": {
+                                        "name": "VILLAZON ALCOCER JAIME CHRISTIAN"
+                                    }
+                                },
+                                {
+                                    "day": "SATURDAY",
+                                    "start": "8:15:00",
+                                    "end": "9:45:00",
+                                    "duration": 2,
+                                    "room": "660",
+                                    "teacher": {
+                                        "name": "VILLAZON ALCOCER JAIME CHRISTIAN"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "VILLAZON ALCOCER JAIME CHRISTIAN"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2010201",
+                    "name": "INTELIGENCIA ARTIFICIAL I",
+                    "groups": [
+                        {
+                            "code": "1",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "11:15:00",
+                                    "end": "12:45:00",
+                                    "duration": 2,
+                                    "room": "691F",
+                                    "teacher": {
+                                        "name": "GARCIA PEREZ CARMEN ROSA"
+                                    }
+                                },
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "11:15:00",
+                                    "end": "12:45:00",
+                                    "duration": 2,
+                                    "room": "692D",
+                                    "teacher": {
+                                        "name": "GARCIA PEREZ CARMEN ROSA"
+                                    }
+                                },
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "692A",
+                                    "teacher": {
+                                        "name": "GARCIA PEREZ CARMEN ROSA"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "GARCIA PEREZ CARMEN ROSA"
+                            }
+                        },
+                        {
+                            "code": "2",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "11:15:00",
+                                    "end": "12:45:00",
+                                    "duration": 2,
+                                    "room": "692H",
+                                    "teacher": {
+                                        "name": "RODRIGUEZ BILBAO ERIKA PATRICIA"
+                                    }
+                                },
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "15:45:00",
+                                    "end": "17:15:00",
+                                    "duration": 2,
+                                    "room": "692B",
+                                    "teacher": {
+                                        "name": "RODRIGUEZ BILBAO ERIKA PATRICIA"
+                                    }
+                                },
+                                {
+                                    "day": "FRIDAY",
+                                    "start": "12:45:00",
+                                    "end": "14:15:00",
+                                    "duration": 2,
+                                    "room": "692H",
+                                    "teacher": {
+                                        "name": "RODRIGUEZ BILBAO ERIKA PATRICIA"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "RODRIGUEZ BILBAO ERIKA PATRICIA"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "code": "F",
+            "subjects": [
+                {
+                    "code": "2010020",
+                    "name": "INGENIERIA DE SOFTWARE",
+                    "groups": [
+                        {
+                            "code": "1",
+                            "periods": [
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "6:45:00",
+                                    "end": "8:15:00",
+                                    "duration": 2,
+                                    "room": "692F",
+                                    "teacher": {
+                                        "name": "CAMACHO DEL CASTILLO INDIRA"
+                                    }
+                                },
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "6:45:00",
+                                    "end": "8:15:00",
+                                    "duration": 2,
+                                    "room": "652",
+                                    "teacher": {
+                                        "name": "CAMACHO DEL CASTILLO INDIRA"
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "6:45:00",
+                                    "end": "8:15:00",
+                                    "duration": 2,
+                                    "room": "692D",
+                                    "teacher": {
+                                        "name": "CAMACHO DEL CASTILLO INDIRA"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "CAMACHO DEL CASTILLO INDIRA"
+                            }
+                        },
+                        {
+                            "code": "2",
+                            "periods": [
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "11:15:00",
+                                    "end": "12:45:00",
+                                    "duration": 2,
+                                    "room": "692B",
+                                    "teacher": {
+                                        "name": "TORRICO BASCOPE ROSEMARY"
+                                    }
+                                },
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "625D",
+                                    "teacher": {
+                                        "name": "TORRICO BASCOPE ROSEMARY"
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "6:45:00",
+                                    "end": "8:15:00",
+                                    "duration": 2,
+                                    "room": "691D",
+                                    "teacher": {
+                                        "name": "TORRICO BASCOPE ROSEMARY"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "TORRICO BASCOPE ROSEMARY"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2010047",
+                    "name": "REDES DE COMPUTADORAS",
+                    "groups": [
+                        {
+                            "code": "1",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "20:15:00",
+                                    "end": "21:45:00",
+                                    "duration": 2,
+                                    "room": "691F",
+                                    "teacher": {
+                                        "name": "HERRERA ACEBEY JOHNNY"
+                                    }
+                                },
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "6:45:00",
+                                    "end": "8:15:00",
+                                    "duration": 2,
+                                    "room": "INFLAB",
+                                    "teacher": {
+                                        "name": "HERRERA ACEBEY JOHNNY"
+                                    }
+                                },
+                                {
+                                    "day": "FRIDAY",
+                                    "start": "6:45:00",
+                                    "end": "8:15:00",
+                                    "duration": 2,
+                                    "room": "INFLAB",
+                                    "teacher": {
+                                        "name": "HERRERA ACEBEY JOHNNY"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "HERRERA ACEBEY JOHNNY"
+                            }
+                        },
+                        {
+                            "code": "2",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "691B",
+                                    "teacher": {
+                                        "name": "ORELLANA ARAOZ JORGE WALTER"
+                                    }
+                                },
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "693A",
+                                    "teacher": {
+                                        "name": "ORELLANA ARAOZ JORGE WALTER"
+                                    }
+                                },
+                                {
+                                    "day": "FRIDAY",
+                                    "start": "8:15:00",
+                                    "end": "9:45:00",
+                                    "duration": 2,
+                                    "room": "692B",
+                                    "teacher": {
+                                        "name": "ORELLANA ARAOZ JORGE WALTER"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "ORELLANA ARAOZ JORGE WALTER"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2010049",
+                    "name": "ESTRUCTURA Y SEMANTICA DE LENGUAJES DE",
+                    "groups": [
+                        {
+                            "code": "1",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "11:15:00",
+                                    "end": "12:45:00",
+                                    "duration": 2,
+                                    "room": "644",
+                                    "teacher": {
+                                        "name": "ROMERO RODRIGUEZ PATRICIA"
+                                    }
+                                },
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "625C",
+                                    "teacher": {
+                                        "name": "ROMERO RODRIGUEZ PATRICIA"
+                                    }
+                                },
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "644",
+                                    "teacher": {
+                                        "name": "ROMERO RODRIGUEZ PATRICIA"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "ROMERO RODRIGUEZ PATRICIA"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2010053",
+                    "name": "TALLER DE BASE DE DATOS",
+                    "groups": [
+                        {
+                            "code": "1",
+                            "periods": [
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "12:45:00",
+                                    "end": "14:15:00",
+                                    "duration": 2,
+                                    "room": "661",
+                                    "teacher": {
+                                        "name": "CALANCHA NAVIA BORIS"
+                                    }
+                                },
+                                {
+                                    "day": "FRIDAY",
+                                    "start": "6:45:00",
+                                    "end": "8:15:00",
+                                    "duration": 2,
+                                    "room": "644",
+                                    "teacher": {
+                                        "name": "CALANCHA NAVIA BORIS"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "CALANCHA NAVIA BORIS"
+                            }
+                        },
+                        {
+                            "code": "2",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "17:15:00",
+                                    "end": "18:45:00",
+                                    "duration": 2,
+                                    "room": "625D",
+                                    "teacher": {
+                                        "name": "CALANCHA NAVIA BORIS"
+                                    }
+                                },
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "11:15:00",
+                                    "end": "12:45:00",
+                                    "duration": 2,
+                                    "room": "644A",
+                                    "teacher": {
+                                        "name": "CALANCHA NAVIA BORIS"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "CALANCHA NAVIA BORIS"
+                            }
+                        },
+                        {
+                            "code": "3",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "6:45:00",
+                                    "end": "8:15:00",
+                                    "duration": 2,
+                                    "room": "690B",
+                                    "teacher": {
+                                        "name": "FLORES SOLIZ JUAN MARCELO"
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "6:45:00",
+                                    "end": "8:15:00",
+                                    "duration": 2,
+                                    "room": "690B",
+                                    "teacher": {
+                                        "name": "FLORES SOLIZ JUAN MARCELO"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "FLORES SOLIZ JUAN MARCELO"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2010202",
+                    "name": "INTELIGENCIA ARTIFICIAL II",
+                    "groups": [
+                        {
+                            "code": "1",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "691C",
+                                    "teacher": {
+                                        "name": "AYOROA CARDOZO JOSE RICHARD"
+                                    }
+                                },
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "693C",
+                                    "teacher": {
+                                        "name": "AYOROA CARDOZO JOSE RICHARD"
+                                    }
+                                },
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "691B",
+                                    "teacher": {
+                                        "name": "AYOROA CARDOZO JOSE RICHARD"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "AYOROA CARDOZO JOSE RICHARD"
+                            }
+                        },
+                        {
+                            "code": "2",
+                            "periods": [
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "625D",
+                                    "teacher": {
+                                        "name": "GARCIA PEREZ CARMEN ROSA"
+                                    }
+                                },
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "11:15:00",
+                                    "end": "12:45:00",
+                                    "duration": 2,
+                                    "room": "690B",
+                                    "teacher": {
+                                        "name": "GARCIA PEREZ CARMEN ROSA"
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "644A",
+                                    "teacher": {
+                                        "name": "GARCIA PEREZ CARMEN ROSA"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "GARCIA PEREZ CARMEN ROSA"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2010203",
+                    "name": "PROGRAMACION WEB",
+                    "groups": [
+                        {
+                            "code": "1",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "8:15:00",
+                                    "end": "9:45:00",
+                                    "duration": 2,
+                                    "room": "681B",
+                                    "teacher": {
+                                        "name": "COSTAS JAUREGUI VLADIMIR ABEL"
+                                    }
+                                },
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "8:15:00",
+                                    "end": "9:45:00",
+                                    "duration": 2,
+                                    "room": "INFLAB",
+                                    "teacher": {
+                                        "name": "COSTAS JAUREGUI VLADIMIR ABEL"
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "690B",
+                                    "teacher": {
+                                        "name": "COSTAS JAUREGUI VLADIMIR ABEL"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "COSTAS JAUREGUI VLADIMIR ABEL"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "code": "G",
+            "subjects": [
+                {
+                    "code": "2010019",
+                    "name": "SIMULACION DE SISTEMAS",
+                    "groups": [
+                        {
+                            "code": "1",
+                            "periods": [
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "652",
+                                    "teacher": {
+                                        "name": "VILLARROEL TAPIA HENRY FRANK"
+                                    }
+                                },
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "14:15:00",
+                                    "end": "15:45:00",
+                                    "duration": 2,
+                                    "room": "623",
+                                    "teacher": {
+                                        "name": "VILLARROEL TAPIA HENRY FRANK"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "VILLARROEL TAPIA HENRY FRANK"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2010024",
+                    "name": "TALLER DE INGENIERIA DE SOFTWARE",
+                    "groups": [
+                        {
+                            "code": "1",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "690D",
+                                    "teacher": {
+                                        "name": "FLORES VILLARROEL CORINA"
+                                    }
+                                },
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "691B",
+                                    "teacher": {
+                                        "name": "FLORES VILLARROEL CORINA"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "FLORES VILLARROEL CORINA"
+                            }
+                        },
+                        {
+                            "code": "2",
+                            "periods": [
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "17:15:00",
+                                    "end": "18:45:00",
+                                    "duration": 2,
+                                    "room": "INFLAB",
+                                    "teacher": {
+                                        "name": "BLANCO COCA LETICIA"
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "11:15:00",
+                                    "end": "12:45:00",
+                                    "duration": 2,
+                                    "room": "625C",
+                                    "teacher": {
+                                        "name": "BLANCO COCA LETICIA"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "BLANCO COCA LETICIA"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2010085",
+                    "name": "RECUPERACION DE LA INFORMACION",
+                    "groups": [
+                        {
+                            "code": "1",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "11:15:00",
+                                    "end": "12:45:00",
+                                    "duration": 2,
+                                    "room": "617B",
+                                    "teacher": {
+                                        "name": "CALANCHA NAVIA BORIS"
+                                    }
+                                },
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "14:15:00",
+                                    "end": "15:45:00",
+                                    "duration": 2,
+                                    "room": "691E",
+                                    "teacher": {
+                                        "name": "CALANCHA NAVIA BORIS"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "CALANCHA NAVIA BORIS"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2010100",
+                    "name": "ARQUITECTURA DE SOFTWARE",
+                    "groups": [
+                        {
+                            "code": "1",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "14:15:00",
+                                    "end": "15:45:00",
+                                    "duration": 2,
+                                    "room": "625C",
+                                    "teacher": {
+                                        "name": "AZERO ALCOCER PABLO"
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "6:45:00",
+                                    "end": "8:15:00",
+                                    "duration": 2,
+                                    "room": "690C",
+                                    "teacher": {
+                                        "name": "AZERO ALCOCER PABLO"
+                                    }
+                                },
+                                {
+                                    "day": "FRIDAY",
+                                    "start": "15:45:00",
+                                    "end": "17:15:00",
+                                    "duration": 2,
+                                    "room": "692D",
+                                    "teacher": {
+                                        "name": "AZERO ALCOCER PABLO"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "AZERO ALCOCER PABLO"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2010204",
+                    "name": "INTERACCION HUMANO COMPUTADOR",
+                    "groups": [
+                        {
+                            "code": "1",
+                            "periods": [
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "6:45:00",
+                                    "end": "8:15:00",
+                                    "duration": 2,
+                                    "room": "692D",
+                                    "teacher": {
+                                        "name": "FLORES VILLARROEL CORINA"
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "17:15:00",
+                                    "end": "18:45:00",
+                                    "duration": 2,
+                                    "room": "652",
+                                    "teacher": {
+                                        "name": "FLORES VILLARROEL CORINA"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "FLORES VILLARROEL CORINA"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2010205",
+                    "name": "TECNOLOGIA REDES AVANZADAS",
+                    "groups": [
+                        {
+                            "code": "1",
+                            "periods": [
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "12:45:00",
+                                    "end": "14:15:00",
+                                    "duration": 2,
+                                    "room": "661",
+                                    "teacher": {
+                                        "name": "MONTECINOS CHOQUE MARCO ANTONIO"
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "18:45:00",
+                                    "end": "20:15:00",
+                                    "duration": 2,
+                                    "room": "692G",
+                                    "teacher": {
+                                        "name": "MONTECINOS CHOQUE MARCO ANTONIO"
+                                    }
+                                },
+                                {
+                                    "day": "FRIDAY",
+                                    "start": "18:45:00",
+                                    "end": "20:15:00",
+                                    "duration": 2,
+                                    "room": "623",
+                                    "teacher": {
+                                        "name": "MONTECINOS CHOQUE MARCO ANTONIO"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "MONTECINOS CHOQUE MARCO ANTONIO"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "code": "H",
+            "subjects": [
+                {
+                    "code": "2010035",
+                    "name": "APLICACION DE SISTEMAS OPERATIVOS",
+                    "groups": [
+                        {
+                            "code": "1",
+                            "periods": [
+                                {
+                                    "day": "FRIDAY",
+                                    "start": "18:45:00",
+                                    "end": "20:15:00",
+                                    "duration": 2,
+                                    "room": "693D",
+                                    "teacher": {
+                                        "name": "CUSSI NICOLAS GROVER HUMBERTO"
+                                    }
+                                },
+                                {
+                                    "day": "SATURDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "691B",
+                                    "teacher": {
+                                        "name": "CUSSI NICOLAS GROVER HUMBERTO"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "CUSSI NICOLAS GROVER HUMBERTO"
+                            }
+                        },
+                        {
+                            "code": "2",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "12:45:00",
+                                    "end": "14:15:00",
+                                    "duration": 2,
+                                    "room": "693B",
+                                    "teacher": {
+                                        "name": "CUSSI NICOLAS GROVER HUMBERTO"
+                                    }
+                                },
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "12:45:00",
+                                    "end": "14:15:00",
+                                    "duration": 2,
+                                    "room": "693B",
+                                    "teacher": {
+                                        "name": "CUSSI NICOLAS GROVER HUMBERTO"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "CUSSI NICOLAS GROVER HUMBERTO"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2010102",
+                    "name": "EVALUACION Y AUDITORIA DE SISTEMAS",
+                    "groups": [
+                        {
+                            "code": "1",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "8:15:00",
+                                    "end": "9:45:00",
+                                    "duration": 2,
+                                    "room": "691C",
+                                    "teacher": {
+                                        "name": "ROMERO RODRIGUEZ PATRICIA"
+                                    }
+                                },
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "11:15:00",
+                                    "end": "12:45:00",
+                                    "duration": 2,
+                                    "room": "691F",
+                                    "teacher": {
+                                        "name": "ROMERO RODRIGUEZ PATRICIA"
+                                    }
+                                },
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "8:15:00",
+                                    "end": "9:45:00",
+                                    "duration": 2,
+                                    "room": "625D",
+                                    "teacher": {
+                                        "name": "ROMERO RODRIGUEZ PATRICIA"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "ROMERO RODRIGUEZ PATRICIA"
+                            }
+                        },
+                        {
+                            "code": "2",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "17:15:00",
+                                    "end": "18:45:00",
+                                    "duration": 2,
+                                    "room": "692C",
+                                    "teacher": {
+                                        "name": "VILLARROEL NOVILLO JIMMY"
+                                    }
+                                },
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "8:15:00",
+                                    "end": "9:45:00",
+                                    "duration": 2,
+                                    "room": "691D",
+                                    "teacher": {
+                                        "name": "VILLARROEL NOVILLO JIMMY"
+                                    }
+                                },
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "17:15:00",
+                                    "end": "18:45:00",
+                                    "duration": 2,
+                                    "room": "692A",
+                                    "teacher": {
+                                        "name": "VILLARROEL NOVILLO JIMMY"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "VILLARROEL NOVILLO JIMMY"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2010207",
+                    "name": "TALLER DE GRADO",
+                    "groups": [
+                        {
+                            "code": "6",
+                            "periods": [
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "617B",
+                                    "teacher": {
+                                        "name": "FLORES VILLARROEL CORINA"
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "681B",
+                                    "teacher": {
+                                        "name": "FLORES VILLARROEL CORINA"
+                                    }
+                                },
+                                {
+                                    "day": "FRIDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "625C",
+                                    "teacher": {
+                                        "name": "FLORES VILLARROEL CORINA"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "FLORES VILLARROEL CORINA"
+                            }
+                        },
+                        {
+                            "code": "7",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "644A",
+                                    "teacher": {
+                                        "name": "ROMERO RODRIGUEZ PATRICIA"
+                                    }
+                                },
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "11:15:00",
+                                    "end": "12:45:00",
+                                    "duration": 2,
+                                    "room": "625C",
+                                    "teacher": {
+                                        "name": "ROMERO RODRIGUEZ PATRICIA"
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "690C",
+                                    "teacher": {
+                                        "name": "ROMERO RODRIGUEZ PATRICIA"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "ROMERO RODRIGUEZ PATRICIA"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2016046",
+                    "name": "CONTABILIDAD BASICA",
+                    "groups": [
+                        {
+                            "code": "3",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "11:15:00",
+                                    "end": "12:45:00",
+                                    "duration": 2,
+                                    "room": "660",
+                                    "teacher": {
+                                        "name": "ARANIBAR LA FUENTE LIGIA"
+                                    }
+                                },
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "660",
+                                    "teacher": {
+                                        "name": "ARANIBAR LA FUENTE LIGIA"
+                                    }
+                                },
+                                {
+                                    "day": "FRIDAY",
+                                    "start": "11:15:00",
+                                    "end": "12:45:00",
+                                    "duration": 2,
+                                    "room": "692C",
+                                    "teacher": {
+                                        "name": "ARANIBAR LA FUENTE LIGIA"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "ARANIBAR LA FUENTE LIGIA"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2016092",
+                    "name": "PLANIFICACION Y EVALUACION DE PROYECTOS",
+                    "groups": [
+                        {
+                            "code": "2",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "690B",
+                                    "teacher": {
+                                        "name": "VARGAS ANTEZANA ADEMAR MARCELO"
+                                    }
+                                },
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "11:15:00",
+                                    "end": "12:45:00",
+                                    "duration": 2,
+                                    "room": "692B",
+                                    "teacher": {
+                                        "name": "VARGAS ANTEZANA ADEMAR MARCELO"
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "692H",
+                                    "teacher": {
+                                        "name": "VARGAS ANTEZANA ADEMAR MARCELO"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "VARGAS ANTEZANA ADEMAR MARCELO"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "code": "I",
+            "subjects": [
+                {
+                    "code": "2010178",
+                    "name": "ENTORNOS VIRTUALES DE APRENDIZAJE",
+                    "groups": [
+                        {
+                            "code": "1",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "15:45:00",
+                                    "end": "17:15:00",
+                                    "duration": 2,
+                                    "room": "693A",
+                                    "teacher": {
+                                        "name": "VILLARROEL NOVILLO JIMMY"
+                                    }
+                                },
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "14:15:00",
+                                    "end": "15:45:00",
+                                    "duration": 2,
+                                    "room": "692H",
+                                    "teacher": {
+                                        "name": "VILLARROEL NOVILLO JIMMY"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "VILLARROEL NOVILLO JIMMY"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2010181",
+                    "name": "TELECOMUNICACION I",
+                    "groups": [
+                        {
+                            "code": "1",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "20:15:00",
+                                    "end": "21:45:00",
+                                    "duration": 2,
+                                    "room": "692E",
+                                    "teacher": {
+                                        "name": "MONTOYA BURGOS YONY RICHARD"
+                                    }
+                                },
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "20:15:00",
+                                    "end": "21:45:00",
+                                    "duration": 2,
+                                    "room": "693B",
+                                    "teacher": {
+                                        "name": "MONTOYA BURGOS YONY RICHARD"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "MONTOYA BURGOS YONY RICHARD"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2010188",
+                    "name": "SERVICIOS TELEMATICOS",
+                    "groups": [
+                        {
+                            "code": "1",
+                            "periods": [
+                                {
+                                    "day": "FRIDAY",
+                                    "start": "20:15:00",
+                                    "end": "21:45:00",
+                                    "duration": 2,
+                                    "room": "691E",
+                                    "teacher": {
+                                        "name": "FIORILO LOZADA AMERICO"
+                                    }
+                                },
+                                {
+                                    "day": "SATURDAY",
+                                    "start": "11:15:00",
+                                    "end": "12:45:00",
+                                    "duration": 2,
+                                    "room": "691D",
+                                    "teacher": {
+                                        "name": "FIORILO LOZADA AMERICO"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "FIORILO LOZADA AMERICO"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2010208",
+                    "name": "MODALIDAD DE TITULACION",
+                    "groups": [
+                        {
+                            "code": "2",
+                            "periods": [
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "8:15:00",
+                                    "end": "9:45:00",
+                                    "duration": 2,
+                                    "room": "INFDEP",
+                                    "teacher": {
+                                        "name": "MONTANO QUIROGA VICTOR HUGO"
+                                    }
+                                },
+                                {
+                                    "day": "FRIDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "INFLAB",
+                                    "teacher": {
+                                        "name": "MONTANO QUIROGA VICTOR HUGO"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "MONTANO QUIROGA VICTOR HUGO"
+                            }
+                        },
+                        {
+                            "code": "3",
+                            "periods": [
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "8:15:00",
+                                    "end": "9:45:00",
+                                    "duration": 2,
+                                    "room": "684A",
+                                    "teacher": {
+                                        "name": "GARCIA PEREZ CARMEN ROSA"
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "8:15:00",
+                                    "end": "9:45:00",
+                                    "duration": 2,
+                                    "room": "684A",
+                                    "teacher": {
+                                        "name": "GARCIA PEREZ CARMEN ROSA"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "GARCIA PEREZ CARMEN ROSA"
+                            }
+                        },
+                        {
+                            "code": "4",
+                            "periods": [
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "8:15:00",
+                                    "end": "9:45:00",
+                                    "duration": 2,
+                                    "room": "690C",
+                                    "teacher": {
+                                        "name": "ROMERO RODRIGUEZ PATRICIA"
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "8:15:00",
+                                    "end": "9:45:00",
+                                    "duration": 2,
+                                    "room": "690C",
+                                    "teacher": {
+                                        "name": "ROMERO RODRIGUEZ PATRICIA"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "ROMERO RODRIGUEZ PATRICIA"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "code": "J",
+            "subjects": [
+                {
+                    "code": "2010066",
+                    "name": "PROCESOS AGILES",
+                    "groups": [
+                        {
+                            "code": "1",
+                            "periods": [
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "14:15:00",
+                                    "end": "15:45:00",
+                                    "duration": 2,
+                                    "room": "692D",
+                                    "teacher": {
+                                        "name": "AZERO ALCOCER PABLO"
+                                    }
+                                },
+                                {
+                                    "day": "FRIDAY",
+                                    "start": "14:15:00",
+                                    "end": "15:45:00",
+                                    "duration": 2,
+                                    "room": "692D",
+                                    "teacher": {
+                                        "name": "AZERO ALCOCER PABLO"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "AZERO ALCOCER PABLO"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2010067",
+                    "name": "SEGUR Y AUDIT DE REDES DE COMPUTADORAS",
+                    "groups": [
+                        {
+                            "code": "1",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "12:45:00",
+                                    "end": "14:15:00",
+                                    "duration": 2,
+                                    "room": "692A",
+                                    "teacher": {
+                                        "name": "MONTOYA BURGOS YONY RICHARD"
+                                    }
+                                },
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "18:45:00",
+                                    "end": "20:15:00",
+                                    "duration": 2,
+                                    "room": "642",
+                                    "teacher": {
+                                        "name": "MONTOYA BURGOS YONY RICHARD"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "MONTOYA BURGOS YONY RICHARD"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2010176",
+                    "name": "PROGRAMACION DE SISTEMAS PARALELOS",
+                    "groups": [
+                        {
+                            "code": "1",
+                            "periods": [
+                                {
+                                    "day": "TUESDAY",
+                                    "start": "17:15:00",
+                                    "end": "18:45:00",
+                                    "duration": 2,
+                                    "room": "644A",
+                                    "teacher": {
+                                        "name": "MONTOYA BURGOS YONY RICHARD"
+                                    }
+                                },
+                                {
+                                    "day": "WEDNESDAY",
+                                    "start": "12:45:00",
+                                    "end": "14:15:00",
+                                    "duration": 2,
+                                    "room": "INFLAB",
+                                    "teacher": {
+                                        "name": "MONTOYA BURGOS YONY RICHARD"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "MONTOYA BURGOS YONY RICHARD"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "code": "2010189",
+                    "name": "RECONOCIMIENTO DE VOZ",
+                    "groups": [
+                        {
+                            "code": "1",
+                            "periods": [
+                                {
+                                    "day": "MONDAY",
+                                    "start": "9:45:00",
+                                    "end": "11:15:00",
+                                    "duration": 2,
+                                    "room": "690C",
+                                    "teacher": {
+                                        "name": "GARCIA PEREZ CARMEN ROSA"
+                                    }
+                                },
+                                {
+                                    "day": "THURSDAY",
+                                    "start": "11:15:00",
+                                    "end": "12:45:00",
+                                    "duration": 2,
+                                    "room": "684A",
+                                    "teacher": {
+                                        "name": "GARCIA PEREZ CARMEN ROSA"
+                                    }
+                                }
+                            ],
+                            "teacher": {
+                                "name": "GARCIA PEREZ CARMEN ROSA"
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

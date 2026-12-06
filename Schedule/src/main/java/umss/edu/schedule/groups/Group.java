@@ -1,5 +1,6 @@
 package umss.edu.schedule.groups;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import lombok.Data;
 import org.springframework.data.rest.core.annotation.RestResource;
 import umss.edu.schedule.periods.Period;
@@ -27,6 +28,7 @@ public class Group implements Serializable {
   @RestResource(exported = false)
   @ManyToOne()
   @JoinColumn(name = "subject_id", referencedColumnName = "id")
+  @JsonIgnore()
   private Subject subject;
 
   @RestResource(exported = false)

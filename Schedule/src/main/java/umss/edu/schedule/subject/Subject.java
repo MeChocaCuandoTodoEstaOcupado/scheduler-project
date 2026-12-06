@@ -3,7 +3,6 @@ package umss.edu.schedule.subject;
 import com.fasterxml.jackson.annotation.JsonIgnore;
 import lombok.Data;
 import org.springframework.data.rest.core.annotation.RestResource;
-import umss.edu.schedule.degree.Degree;
 import umss.edu.schedule.groups.Group;
 
 import jakarta.persistence.*;
@@ -29,7 +28,6 @@ public class Subject implements Serializable {
   private String code;
 
   @OneToMany(mappedBy = "subject")
-  @JsonIgnore
   private List<Group> groups;
 
   @RestResource(exported = false)
