@@ -1,5 +1,9 @@
 # SchedulerProject
 
+This is a system to help generate schedule for students to avoid classes times crossing or having empty periods between, and manage school/college group classes schedule offers
+
+This repository contains the backend API and genetic algorithm logic
+
 This is a java spring project using:
 * java 17
 * gradle 7.6
